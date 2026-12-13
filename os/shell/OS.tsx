@@ -27,11 +27,14 @@ export function OS({ catalog }: { catalog: Catalog }) {
   const identity = useSystem((s) => s.prefs.identity);
   const viewport = useViewport();
 
-  // 1. hydrate preferences (+ ?identity= for reviewing directions) and the tab's last session
+  // 1. hydrate preferences (+ ?identity= and ?layout= for reviewing directions) and the tab's last session
   useEffect(() => {
     const prefs = readPrefs();
-    const param = new URLSearchParams(window.location.search).get("identity");
+    const params = new URLSearchParams(window.location.search);
+    const param = params.get("identity");
     if (isIdentity(param)) prefs.identity = param;
+    const layout = params.get("layout");
+    if (layout === "taskbar" || layout === "classic") prefs.layout = layout;
     sys.dispatch({ type: "hydrate", prefs });
     const session = readSession(isApp);
     if (session) wm.dispatch({ type: "hydrate", windows: session.windows, focusedId: session.focusedId });

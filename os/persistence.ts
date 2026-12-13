@@ -13,19 +13,24 @@ import type { Win } from "./store/windows.ts";
 export const PREFS_KEY = "os:prefs:v1";
 export const SESSION_KEY = "os:session:v1";
 
+export const LAYOUTS = ["classic", "taskbar"] as const;
+export type Layout = (typeof LAYOUTS)[number];
+
 export type Prefs = {
   booted: boolean;
   identity: IdentityId;
   wallpaper: string;
   sound: boolean;
   volume: number; // 0..1
+  /** "taskbar": Windows-style bottom bar with Start; "classic": top system bar plus dock */
+  layout: Layout;
   /** archive file ids in the Recycle Bin, most recent last */
   trash: string[];
   /** ids removed by emptying the bin: hidden until the computer is reset */
   purged: string[];
 };
 
-export const DEFAULT_PREFS: Prefs = { booted: false, identity: DEFAULT_IDENTITY, wallpaper: "", sound: true, volume: 0.7, trash: [], purged: [] };
+export const DEFAULT_PREFS: Prefs = { booted: false, identity: DEFAULT_IDENTITY, wallpaper: "", sound: true, volume: 0.7, layout: "classic", trash: [], purged: [] };
 
 const ids = (v: unknown): string[] => (Array.isArray(v) ? [...new Set(v.filter((x): x is string => typeof x === "string"))].slice(-500) : []);
 
@@ -39,6 +44,7 @@ export function parsePrefs(raw: string | null): Prefs {
       wallpaper: typeof d.wallpaper === "string" ? d.wallpaper : DEFAULT_PREFS.wallpaper,
       sound: typeof d.sound === "boolean" ? d.sound : DEFAULT_PREFS.sound,
       volume: typeof d.volume === "number" && d.volume >= 0 && d.volume <= 1 ? d.volume : DEFAULT_PREFS.volume,
+      layout: (LAYOUTS as readonly string[]).includes(d.layout as string) ? (d.layout as Layout) : DEFAULT_PREFS.layout,
       trash: ids(d.trash),
       purged: ids(d.purged),
     };

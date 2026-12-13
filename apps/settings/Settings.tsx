@@ -44,7 +44,25 @@ export default function Settings({ layout }: AppProps) {
       <div className="min-h-0 flex-1 overflow-y-auto p-6 max-md:p-4" data-testid={`settings-${section}`}>
         {section === "appearance" && (
           <>
-            <Heading title="Wallpaper" note="Drawn in code, so it stays sharp at any size." />
+            <Heading title="Layout" note="Where the system controls live." />
+            <div className="mt-3 grid grid-cols-2 gap-2 max-sm:grid-cols-1" role="radiogroup" aria-label="Layout">
+              {SYSTEM_OPTIONS.layouts.map((l) => (
+                <button
+                  key={l.id}
+                  type="button"
+                  role="radio"
+                  aria-checked={prefs.layout === l.id}
+                  onClick={() => setPrefs({ layout: l.id })}
+                  className={`rounded-control border px-3 py-2 text-left ${prefs.layout === l.id ? "border-accent/70 bg-g3" : "border-line hover:bg-g3"}`}
+                  data-layout-option={l.id}
+                >
+                  <span className="block text-xs text-fg">{l.name}</span>
+                  <span className="block text-2xs text-muted">{l.note}</span>
+                </button>
+              ))}
+            </div>
+
+            <Heading title="Wallpaper" note="Drawn in code, so it stays sharp at any size." className="mt-8" />
             <div className="mt-3 grid grid-cols-[repeat(auto-fill,minmax(9rem,1fr))] gap-3" role="radiogroup" aria-label="Wallpaper">
               {SYSTEM_OPTIONS.wallpapers.map((w) => (
                 <button
