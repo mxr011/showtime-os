@@ -15,7 +15,7 @@
     "test": "node --experimental-strip-types --no-warnings=ExperimentalWarning --test \"tests/unit/**/*.test.ts\"",
     "test:e2e": "playwright test --trace off",
     "check": "npm run validate && npm run typecheck && npm run lint && npm test",
-    "vercel-build": "npm run validate:production && next build"
+    "vercel-build": "npm run validate && next build"
   },
   "dependencies": {
     "next": "^16.5.1",
