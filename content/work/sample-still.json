@@ -4,16 +4,45 @@
   "sample": true,
   "year": 2026,
   "summary": "A generated gradient still used to build the Photoshop canvas, zoom and pan. Not portfolio work.",
-  "description": ["Generated test artwork. Replace with approved work after the asset audit."],
-  "role": ["Sample"],
+  "description": [
+    "Generated test artwork. Replace with approved work after the asset audit."
+  ],
+  "role": [
+    "Sample"
+  ],
   "featured": false,
   "order": 9003,
-  "apps": [{ "app": "photoshop", "category": "Key Visuals" }],
-  "archive": "personal-projects",
-  "thumbnail": { "type": "image", "src": "/media/work/sample-still/thumb.jpg", "alt": "Sample artwork thumbnail", "width": 960, "height": 600 },
-  "media": [
-    { "type": "image", "src": "/media/work/sample-still/artwork.jpg", "alt": "Sample artwork: a warm graphite gradient", "width": 2000, "height": 1250 }
+  "apps": [
+    {
+      "app": "photoshop",
+      "category": "Key Visuals"
+    }
   ],
-  "layers": ["SAMPLE Text", "Caption", "Gradient Fill", "Background"],
-  "source": { "kind": "original" }
+  "archive": "personal-projects",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/sample-still/thumb.jpg",
+    "alt": "Sample artwork thumbnail",
+    "width": 960,
+    "height": 600
+  },
+  "media": [
+    {
+      "type": "image",
+      "src": "/media/work/sample-still/artwork.jpg",
+      "alt": "Sample artwork: a warm graphite gradient",
+      "width": 2000,
+      "height": 1250
+    }
+  ],
+  "layers": [
+    "SAMPLE Text",
+    "Caption",
+    "Gradient Fill",
+    "Background"
+  ],
+  "source": {
+    "kind": "original"
+  },
+  "draft": true
 }

@@ -70,6 +70,9 @@ export function loadContent(root: string = process.cwd()): LoadReport {
   try {
     const data: unknown = JSON.parse(fs.readFileSync(profilePath, "utf8"));
     const issues = validateProfile(data);
+    for (const p of mediaPaths(data)) {
+      if (!fs.existsSync(path.join(root, "public", p))) issues.push(`missing file: public${p}`);
+    }
     if (issues.length) report.errors.push({ file: "content/profile.json", issues });
     else profile = data as Profile;
   } catch (e) {

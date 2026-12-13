@@ -1,0 +1,21 @@
+{
+  "slug": "mxr-summer-love",
+  "title": "Summer Love",
+  "artist": "MXR",
+  "folder": "productions",
+  "category": "Original Productions",
+  "artwork": {
+    "type": "image",
+    "src": "/media/audio/mxr-summer-love.jpg",
+    "alt": "Summer Love cover artwork",
+    "width": 1000,
+    "height": 1000
+  },
+  "rights": "owned",
+  "audio": {
+    "type": "audio",
+    "src": "/media/audio/mxr-summer-love.m4a",
+    "duration": 251.935,
+    "peaks": "/media/audio/mxr-summer-love.peaks.json"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "sample-tone-study-2",
+  "title": "Tone Study 2",
+  "sample": true,
+  "artist": "Sample",
+  "folder": "productions",
+  "category": "Experiments",
+  "year": 2026,
+  "artwork": {
+    "type": "image",
+    "src": "/media/audio/sample-tone-study-2.svg",
+    "alt": "Sample artwork for Tone Study 2",
+    "width": 600,
+    "height": 600
+  },
+  "rights": "owned",
+  "audio": {
+    "type": "audio",
+    "src": "/media/audio/sample-tone-study-2.m4a",
+    "duration": 30.5,
+    "peaks": "/media/audio/sample-tone-study-2.peaks.json"
+  },
+  "draft": true
+}

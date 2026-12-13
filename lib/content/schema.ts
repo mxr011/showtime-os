@@ -126,15 +126,16 @@ export function validateTrack(d: unknown, file = ""): string[] {
   i.req(isStr(d.artist), "artist is required");
   i.req(MUSIC_FOLDERS.some((f) => f.slug === d.folder), "folder must be productions | remixes | dj-sets");
   checkImage(d.artwork, "artwork", i);
-  if (d.rights === "owned") {
-    if (!isObj(d.audio)) i.add('rights "owned" needs an audio file');
+  if (d.rights === "owned" || d.rights === "refix") {
+    if (!isObj(d.audio)) i.add(`rights "${d.rights}" needs an audio file`);
     else { checkSrc(d.audio.src, "audio.src", i); i.req(isNum(d.audio.duration), "audio.duration is required"); }
-    i.req(d.embed === undefined, 'rights "owned" tracks are self-hosted, not embedded');
+    i.req(d.embed === undefined, "self-hosted tracks are not embedded");
+    if (d.rights === "refix") i.req(isObj(d.original) && isStr(d.original.title) && isStr(d.original.artist), 'rights "refix" must credit the original: { title, artist }');
   } else if (d.rights === "embed") {
     if (!isObj(d.embed)) i.add('rights "embed" needs an authorised embed');
     else checkEmbed(d.embed, "embed", i);
     i.req(d.audio === undefined, "third-party material must not be self-hosted: use an embed");
-  } else i.add('rights must be "owned" or "embed"');
+  } else i.add('rights must be "owned", "refix" or "embed"');
   return i.list;
 }
 
@@ -145,6 +146,12 @@ export function validateProfile(d: unknown): string[] {
   for (const k of ["disciplines", "background", "skills", "software"]) i.req(isStrArr(d[k]), `${k} must be a list of strings`);
   i.req(Array.isArray(d.experience), "experience must be a list");
   i.req(Array.isArray(d.links), "links must be a list");
+  if (d.portrait !== undefined) checkImage(d.portrait, "portrait", i);
+  if (d.photos !== undefined) {
+    if (!Array.isArray(d.photos)) i.add("photos must be a list");
+    else d.photos.forEach((m, n) => checkImage(m, `photos[${n}]`, i));
+  }
+  if (d.photoCredit !== undefined) i.req(isStr(d.photoCredit), "photoCredit must be a string");
   return i.list;
 }
 

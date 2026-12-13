@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <g id="Background"><rect width="1600" height="1000" fill="#f4f1ea"/></g>
+  <g id="Grid" fill="none" stroke="#d8d2c4" stroke-width="1">
+    <path d="M0 100H1600M0 200H1600M0 300H1600M0 400H1600M0 500H1600M0 600H1600M0 700H1600M0 800H1600M0 900H1600"/>
+    <path d="M100 0V1000M200 0V1000M300 0V1000M400 0V1000M500 0V1000M600 0V1000M700 0V1000M800 0V1000M900 0V1000M1000 0V1000M1100 0V1000M1200 0V1000M1300 0V1000M1400 0V1000M1500 0V1000"/>
+  </g>
+  <g id="Construction" fill="none" stroke="#e3a25d" stroke-width="2" stroke-dasharray="8 6">
+    <circle cx="800" cy="460" r="260"/>
+    <circle cx="800" cy="460" r="160"/>
+    <path d="M540 460H1060M800 200V720"/>
+  </g>
+  <g id="Mark">
+    <path d="M640 620V300L800 460 960 300V620" fill="none" stroke="#151517" stroke-width="56" stroke-linejoin="miter" stroke-linecap="square"/>
+    <circle cx="800" cy="620" r="22" fill="#e3a25d"/>
+  </g>
+  <g id="Label" font-family="Helvetica, Arial, sans-serif" fill="#151517">
+    <text x="800" y="820" text-anchor="middle" font-size="44" font-weight="700" letter-spacing="10">SAMPLE MARK</text>
+    <text x="800" y="866" text-anchor="middle" font-size="22" letter-spacing="4" fill="#76767c">GENERATED TEST ARTWORK · NOT PORTFOLIO WORK</text>
+  </g>
+</svg>

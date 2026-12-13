@@ -1,0 +1,21 @@
+{
+  "slug": "mxr-kuporona",
+  "title": "Kuporona",
+  "artist": "MXR",
+  "folder": "productions",
+  "category": "Original Productions",
+  "artwork": {
+    "type": "image",
+    "src": "/media/audio/mxr-kuporona.jpg",
+    "alt": "Kuporona cover artwork",
+    "width": 1000,
+    "height": 1000
+  },
+  "rights": "owned",
+  "audio": {
+    "type": "audio",
+    "src": "/media/audio/mxr-kuporona.m4a",
+    "duration": 360.931,
+    "peaks": "/media/audio/mxr-kuporona.peaks.json"
+  }
+}

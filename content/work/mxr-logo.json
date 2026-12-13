@@ -1,0 +1,59 @@
+{
+  "slug": "mxr-logo",
+  "title": "MXR Logo",
+  "year": 2026,
+  "summary": "The MXR wordmark, the logo for Marlon's music releases.",
+  "description": [
+    "Wordmark for MXR, used across singles, covers and profiles. The vector artboards here were traced from the supplied PNG for this computer."
+  ],
+  "role": [
+    "Logo"
+  ],
+  "tags": [
+    "music",
+    "review-pending"
+  ],
+  "featured": false,
+  "order": 201,
+  "apps": [
+    {
+      "app": "illustrator",
+      "category": "Logo Systems"
+    }
+  ],
+  "archive": "personal-projects",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/mxr-logo/mxr-logo.png",
+    "alt": "MXR wordmark",
+    "width": 1080,
+    "height": 1080
+  },
+  "media": [
+    {
+      "type": "image",
+      "src": "/media/work/mxr-logo/wordmark-light.svg",
+      "alt": "MXR wordmark in black on white",
+      "width": 1080,
+      "height": 1080,
+      "caption": "Wordmark"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-logo/wordmark-dark.svg",
+      "alt": "MXR wordmark in white on black",
+      "width": 1080,
+      "height": 1080,
+      "caption": "Wordmark, reversed"
+    }
+  ],
+  "layers": [
+    "M",
+    "X",
+    "R",
+    "Background"
+  ],
+  "source": {
+    "kind": "original"
+  }
+}

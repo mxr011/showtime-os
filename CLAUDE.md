@@ -10,7 +10,7 @@ This is an **independent creative experiment**: its own repo, Vercel project, id
 - **Pause for approval before:** finalising the OS name/logo, committing to the final identity, importing any portfolio content, irreversible infrastructure changes, anything going to production.
 - **Content honesty:** never invent clients, credits, dates, descriptions or achievements. Development content is `"sample": true`, shows a visible SAMPLE badge, and `npm run validate:production` (run automatically on Vercel production builds) blocks it.
 - **Adobe:** original icon interpretations only; real app names used descriptively with the non-affiliation line ("An interface simulation inspired by Adobe X. Not affiliated with or endorsed by Adobe."). No Adobe artwork or assets.
-- **Music:** self-host only originals Marlon owns (`rights: "owned"`). Remixes, edits and mixes with third-party recordings: authorised embeds (`rights: "embed"`) or omitted.
+- **Music:** self-host originals Marlon owns (`rights: "owned"`). Marlon decided (13 Dec 2026) to self-host his own refixes of other songs as `rights: "refix"`, always crediting the source in `original` ({title, artist}). Other third-party material (DJ mixes, edits): authorised embeds (`rights: "embed"`) or omitted.
 - **No new dependencies** without a stated reason. Runtime deps: next, react, react-dom. Dev: Tailwind, TypeScript, ESLint, @playwright/test (exact version 1.63.0 = the pre-installed browser).
 - Every phase: `npm run check`, `npm run build`, `npm run test:e2e`, manual checks on the preview. A feature is done when it is tested, not when it renders.
 

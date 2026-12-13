@@ -71,7 +71,7 @@ export function buildArchive(c: Catalog): FsFolder {
         f.label,
         c.tracks
           .filter((t) => t.folder === f.slug)
-          .map((t) => ({ kind: "file", id: `music/${f.slug}/${t.slug}`, name: t.title, ext: t.rights === "owned" ? "wav" : "link", opensWith: "music", ref: { kind: "track", slug: t.slug }, sample: t.sample })),
+          .map((t) => ({ kind: "file", id: `music/${f.slug}/${t.slug}`, name: t.title, ext: t.rights !== "embed" ? "wav" : "link", opensWith: "music", ref: { kind: "track", slug: t.slug }, sample: t.sample })),
       ),
     ),
   );

@@ -316,3 +316,15 @@ button {
     transition-duration: 1ms !important;
   }
 }
+
+/* Illustrator outline view: paths without paint (Ctrl/⌘ Y) */
+.ai-outline svg * {
+  fill: none !important;
+  stroke: #1c1c1f !important;
+  stroke-width: 1px !important;
+  stroke-dasharray: none !important;
+  vector-effect: non-scaling-stroke;
+}
+.ai-outline svg text {
+  stroke-width: 0.5px !important;
+}

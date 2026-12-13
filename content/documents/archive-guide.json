@@ -1,0 +1,28 @@
+{
+  "slug": "archive-guide",
+  "title": "How the Archive Is Organised",
+  "sample": true,
+  "approved": false,
+  "folder": "concepts",
+  "category": "Project Documentation",
+  "format": "slides",
+  "date": "2026-12-12",
+  "summary": "A short deck on how projects are filed across apps and the Creative Archive.",
+  "blocks": [
+    {
+      "type": "slide",
+      "title": "One project, several places",
+      "body": "A project can appear in more than one app. A commercial can be a sequence in Premiere and a composition in After Effects."
+    },
+    {
+      "type": "slide",
+      "title": "The Creative Archive",
+      "body": "File Explorer keeps every project in one of four folders: Commercial Work, Personal Projects, Experiments and Research."
+    },
+    {
+      "type": "slide",
+      "title": "Only approved work",
+      "body": "Projects arrive through a one-way import of approved records. Development samples carry a SAMPLE badge and cannot reach production."
+    }
+  ]
+}

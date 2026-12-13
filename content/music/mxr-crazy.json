@@ -1,0 +1,22 @@
+{
+  "slug": "mxr-crazy",
+  "title": "Crazy",
+  "artist": "MXR",
+  "folder": "productions",
+  "category": "Original Productions",
+  "year": 2023,
+  "artwork": {
+    "type": "image",
+    "src": "/media/audio/mxr-logo-art.jpg",
+    "alt": "MXR logo (no cover artwork for this track yet)",
+    "width": 1000,
+    "height": 1000
+  },
+  "rights": "owned",
+  "audio": {
+    "type": "audio",
+    "src": "/media/audio/mxr-crazy.m4a",
+    "duration": 512.785,
+    "peaks": "/media/audio/mxr-crazy.peaks.json"
+  }
+}
