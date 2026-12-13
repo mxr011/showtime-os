@@ -204,7 +204,7 @@ export const Window = memo(function Window({ id }: { id: string }) {
         <WindowControls id={id} maximized={win.maximized} title={win.title} />
       </div>
       <div className="relative min-h-0 flex-1">
-        <AppHost appId={win.appId} windowId={id} docId={win.docId} layout="desktop" />
+        <AppHost key={win.docId ?? ""} appId={win.appId} windowId={id} docId={win.docId} layout="desktop" />
       </div>
       {!win.maximized && EDGES.map((edge) => <div key={edge} className={`rz rz-${edge}`} data-edge={edge} onPointerDown={onEdgePointerDown(edge)} />)}
     </section>

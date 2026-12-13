@@ -2,6 +2,7 @@
 import { useEffect } from "react";
 import { commands } from "./commands";
 import { closeContextMenu } from "./menus/ContextMenu";
+import { toggleSearch } from "./search/searchState";
 
 /**
  * Global window shortcuts. Uses e.code (physical keys) so Alt/Option combinations work on
@@ -13,6 +14,14 @@ export function useGlobalShortcuts(enabled: boolean) {
     if (!enabled) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") closeContextMenu();
+      // "/" opens search when nothing is being typed into
+      const t = e.target as HTMLElement | null;
+      const typing = !!t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
+      if (e.key === "/" && !typing && !e.altKey && !e.ctrlKey && !e.metaKey) {
+        e.preventDefault();
+        toggleSearch();
+        return;
+      }
       if (!e.altKey || e.ctrlKey || e.metaKey) return;
       const map: Record<string, () => void> = {
         Backquote: () => commands.cycle(e.shiftKey ? -1 : 1),
@@ -20,6 +29,7 @@ export function useGlobalShortcuts(enabled: boolean) {
         KeyM: () => commands.minimizeWindow(),
         ArrowUp: () => commands.toggleMaximize(),
         KeyD: () => commands.showDesktop(),
+        KeyS: () => toggleSearch(),
       };
       const fn = map[e.code];
       if (fn) {

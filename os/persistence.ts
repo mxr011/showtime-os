@@ -1,7 +1,8 @@
 /**
  * Persistence. Pure parse/serialise functions (unit-tested) plus thin storage helpers.
  *
- * - Preferences (localStorage, survive visits): has-booted, identity, wallpaper, sound, volume.
+ * - Preferences (localStorage, survive visits): has-booted, identity, wallpaper, sound, volume,
+ *   and the Recycle Bin (ids of archive files the visitor deleted; restorable).
  * - Session (sessionStorage, this tab only): open windows, so a reload restores the desktop
  *   but a new visit starts clean.
  * Keys are versioned; anything unreadable falls back to defaults.
@@ -18,9 +19,15 @@ export type Prefs = {
   wallpaper: string;
   sound: boolean;
   volume: number; // 0..1
+  /** archive file ids in the Recycle Bin, most recent last */
+  trash: string[];
+  /** ids removed by emptying the bin: hidden until the computer is reset */
+  purged: string[];
 };
 
-export const DEFAULT_PREFS: Prefs = { booted: false, identity: DEFAULT_IDENTITY, wallpaper: "", sound: true, volume: 0.7 };
+export const DEFAULT_PREFS: Prefs = { booted: false, identity: DEFAULT_IDENTITY, wallpaper: "", sound: true, volume: 0.7, trash: [], purged: [] };
+
+const ids = (v: unknown): string[] => (Array.isArray(v) ? [...new Set(v.filter((x): x is string => typeof x === "string"))].slice(-500) : []);
 
 export function parsePrefs(raw: string | null): Prefs {
   if (!raw) return { ...DEFAULT_PREFS };
@@ -32,6 +39,8 @@ export function parsePrefs(raw: string | null): Prefs {
       wallpaper: typeof d.wallpaper === "string" ? d.wallpaper : DEFAULT_PREFS.wallpaper,
       sound: typeof d.sound === "boolean" ? d.sound : DEFAULT_PREFS.sound,
       volume: typeof d.volume === "number" && d.volume >= 0 && d.volume <= 1 ? d.volume : DEFAULT_PREFS.volume,
+      trash: ids(d.trash),
+      purged: ids(d.purged),
     };
   } catch {
     return { ...DEFAULT_PREFS };

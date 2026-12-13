@@ -95,8 +95,12 @@ const put = (s: WMState, win: Win): WMState => ({ ...s, windows: { ...s.windows,
 
 function open(s: WMState, spec: OpenSpec): WMState {
   if (spec.singleInstance) {
-    const existing = s.order.find((id) => s.windows[id].appId === spec.appId && s.windows[id].docId === spec.docId);
-    if (existing) return focus(put(s, { ...s.windows[existing], minimized: false }), existing);
+    // one window per app: bring it forward, and point it at the requested document (the view remounts on a new docId)
+    const existing = [...s.order].reverse().find((id) => s.windows[id].appId === spec.appId);
+    if (existing) {
+      const win = s.windows[existing];
+      return focus(put(s, { ...win, minimized: false, docId: spec.docId ?? win.docId }), existing);
+    }
   }
   const seq = s.seq + 1;
   const id = `w${seq}`;

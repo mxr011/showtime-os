@@ -8,6 +8,8 @@ import { IDENTITIES } from "../identity";
 import { AppHost } from "../window/AppHost";
 import { Wallpaper, wallpaperOrDefault } from "../desktop/Wallpaper";
 import { Notifications } from "../notifications/Notifications";
+import { SearchOverlay } from "../search/SearchOverlay";
+import { openSearch } from "../search/searchState";
 import { AppIcon } from "@/ui/AppIcon";
 import { Mark } from "@/ui/Mark";
 import { Clock } from "../systembar/Clock";
@@ -76,7 +78,7 @@ export function MobileShell() {
                 </button>
               </div>
               <div className="relative min-h-0 flex-1">
-                <AppHost appId={w.appId} windowId={id} docId={w.docId} layout="compact" />
+                <AppHost key={w.docId ?? ""} appId={w.appId} windowId={id} docId={w.docId} layout="compact" />
               </div>
             </section>
           );
@@ -87,6 +89,9 @@ export function MobileShell() {
       <nav aria-label="System" className="relative z-20 flex h-14 shrink-0 items-center justify-center gap-6 border-t border-line bg-g1/90 backdrop-blur-sm">
         <button type="button" className="rounded-control px-3 py-2 text-xs text-muted" onClick={commands.showDesktop}>
           Home
+        </button>
+        <button type="button" className="rounded-control px-3 py-2 text-xs text-muted" onClick={() => openSearch()} data-testid="mobile-search">
+          Search
         </button>
         <button
           type="button"
@@ -134,6 +139,7 @@ export function MobileShell() {
         </div>
       )}
       <Notifications />
+      <SearchOverlay compact />
     </div>
   );
 }

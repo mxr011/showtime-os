@@ -139,3 +139,13 @@ test("dragging a maximised window restores it under the pointer", () => {
   assert.equal(b.w, 600);
   assert.equal(b.x, 720 - 300);
 });
+
+test("a single-instance app reuses its window and switches to the requested document", () => {
+  const spec = { appId: "music", title: "Music", size: { w: 400, h: 300 }, minSize: { w: 200, h: 100 }, singleInstance: true };
+  let s = wmReducer({ ...initialWM(), area: { x: 0, y: 28, w: 1200, h: 800 } }, { type: "open", spec });
+  s = wmReducer(s, { type: "open", spec: { ...spec, docId: "a" } });
+  assert.equal(s.order.length, 1);
+  assert.equal(s.windows[s.order[0]].docId, "a");
+  s = wmReducer(s, { type: "open", spec });
+  assert.equal(s.windows[s.order[0]].docId, "a");
+});

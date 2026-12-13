@@ -105,3 +105,34 @@ export function findNode(root: FsFolder, id: string): FsNode | undefined {
   }
   return undefined;
 }
+
+/** Every file in the tree, depth first. */
+export function allFiles(root: FsFolder): FsFile[] {
+  return root.children.flatMap((c) => (c.kind === "file" ? [c] : allFiles(c)));
+}
+
+/** The folders from the root down to (and including) the node's parent folder, or the folder itself. */
+export function pathTo(root: FsFolder, id: string): FsFolder[] {
+  if (root.id === id) return [root];
+  for (const c of root.children) {
+    if (c.id === id) return [root];
+    if (c.kind === "folder") {
+      const sub = pathTo(c, id);
+      if (sub.length) return [root, ...sub];
+    }
+  }
+  return [];
+}
+
+/** The tree without the files the visitor moved to the Recycle Bin. */
+export function withoutTrash(root: FsFolder, trash: readonly string[]): FsFolder {
+  if (!trash.length) return root;
+  const strip = (f: FsFolder): FsFolder => ({
+    ...f,
+    children: f.children.filter((c) => !(c.kind === "file" && trash.includes(c.id))).map((c) => (c.kind === "folder" ? strip(c) : c)),
+  });
+  return strip(root);
+}
+
+/** File name as shown in listings: last id segment plus extension. */
+export const fileName = (f: FsFile) => `${f.id.split("/").pop()}.${f.ext}`;

@@ -8,8 +8,8 @@ export const manifest: AppManifest = {
   defaultSize: { w: 920, h: 600 },
   minSize: { w: 520, h: 360 },
   singleInstance: false,
-  desktop: false,
-  dock: false,
+  desktop: true,
+  dock: true,
   phase: 4,
-  load: () => import("@/ui/AppPending"),
+  load: () => import("./Explorer"),
 };

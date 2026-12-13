@@ -13,12 +13,12 @@ import { SampleBadge } from "@/ui/SampleBadge";
  * Experiments: a light table for unreleased and unusual work. Category filter, a grid of
  * pieces (previews loop silently on hover), and a viewer that steps through a piece's media.
  */
-export default function Experiments({ windowId, layout }: AppProps) {
+export default function Experiments({ windowId, docId, layout }: AppProps) {
   const catalog = useCatalog();
   const groups = useMemo(() => workByCategory(catalog, "experiments"), [catalog]);
   const [cat, setCat] = useState<string>("all");
   const items = useMemo(() => (cat === "all" ? groups.flatMap((g) => g.items) : groups.find((g) => g.category === cat)?.items ?? []), [groups, cat]);
-  const [open, setOpen] = useState<Work | null>(null);
+  const [open, setOpen] = useState<Work | null>(() => (docId ? groups.flatMap((g) => g.items).find((w) => w.slug === docId) ?? null : null));
   const rootRef = useRef<HTMLDivElement>(null);
   useFocusOnMount(rootRef);
   const { setTitle } = useWindow(windowId);

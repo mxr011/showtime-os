@@ -3,12 +3,19 @@
  * The OS's public API for apps. Apps import from here, ui/ and lib/content only:
  * never from other apps and never from OS internals.
  */
-import { createContext, useContext, useEffect, type RefObject } from "react";
+import { createContext, useContext, useEffect, useMemo, type RefObject } from "react";
 import type { Catalog } from "@/lib/content/types";
+import { buildArchive, withoutTrash, type FsFolder } from "@/lib/content/archive";
+import { buildSearchIndex, type SearchItem } from "@/lib/content/search";
 import { sys, useSystem, useWM, wm } from "./store";
-import { IDENTITIES } from "./identity";
+import { IDENTITIES, IDENTITY_IDS, type IdentityId } from "./identity";
 import { APPS, getApp, openSpec } from "./registry";
+import { commands, SHORTCUTS } from "./commands";
+import { PREFS_KEY, SESSION_KEY, type Prefs } from "./persistence";
+import { WALLPAPERS, Wallpaper, wallpaperOrDefault } from "./desktop/Wallpaper";
+import { openSearch } from "./search/searchState";
 import { MediaSession } from "./media/MediaSession";
+import { playNotice } from "./media/sounds";
 import type { Notice } from "./store/system";
 
 export type { AppProps } from "./types";
@@ -82,4 +89,78 @@ export function useSystemInfo() {
     apps: APPS.map((a) => ({ id: a.id, name: a.name, phase: a.phase, simulates: a.simulates })),
     openWindows: windows,
   };
+}
+
+/* --------------------------------------------------------------- archive */
+
+/** The Creative Archive as the visitor sees it (files in the Recycle Bin left out). */
+export function useArchive(): FsFolder {
+  const catalog = useCatalog();
+  const full = useMemo(() => buildArchive(catalog), [catalog]);
+  const trash = useSystem((s) => s.prefs.trash);
+  const purged = useSystem((s) => s.prefs.purged);
+  return useMemo(() => withoutTrash(full, [...trash, ...purged]), [full, trash, purged]);
+}
+
+/** The whole archive, Recycle Bin included (for the bin itself). */
+export function useFullArchive(): FsFolder {
+  const catalog = useCatalog();
+  return useMemo(() => buildArchive(catalog), [catalog]);
+}
+
+/** The system search index over apps, folders and records, without binned files. */
+export function useSearchIndex(): SearchItem[] {
+  const catalog = useCatalog();
+  const root = useArchive();
+  return useMemo(() => buildSearchIndex(catalog, root, APPS.filter((a) => a.id !== "test-pattern").map((a) => ({ id: a.id, name: a.name, description: a.description }))), [catalog, root]);
+}
+
+export const useTrash = () => useSystem((s) => s.prefs.trash);
+export const trashFiles = (ids: string[]) => sys.dispatch({ type: "trash", ids });
+export const restoreFiles = (ids: string[]) => sys.dispatch({ type: "restore", ids });
+export const emptyTrash = () => sys.dispatch({ type: "emptyTrash" });
+
+export { openSearch };
+
+/* -------------------------------------------------------------- settings */
+
+export type UserPrefs = Pick<Prefs, "identity" | "wallpaper" | "sound" | "volume">;
+
+export function usePrefs(): UserPrefs & { wallpaper: string } {
+  const p = useSystem((s) => s.prefs);
+  return { identity: p.identity, wallpaper: wallpaperOrDefault(p.wallpaper), sound: p.sound, volume: p.volume };
+}
+
+export function setPrefs(prefs: Partial<UserPrefs>) {
+  sys.dispatch({ type: "setPrefs", prefs });
+}
+
+export const SYSTEM_OPTIONS = {
+  wallpapers: WALLPAPERS.map((w) => ({ id: w.id as string, name: w.name as string })),
+  identities: IDENTITY_IDS.map((id) => ({ id, name: IDENTITIES[id].name, tagline: IDENTITIES[id].tagline })),
+  shortcuts: SHORTCUTS,
+};
+
+/** A small live preview of a wallpaper (Settings). */
+export function WallpaperPreview({ identity, id }: { identity: IdentityId; id: string }) {
+  return Wallpaper({ identity, id: wallpaperOrDefault(id) });
+}
+
+export const restart = () => commands.restart();
+
+/** Forget everything this browser stored (preferences, Recycle Bin, emptied files, open windows) and start again. */
+export function resetComputer() {
+  try {
+    localStorage.removeItem(PREFS_KEY);
+    sessionStorage.removeItem(SESSION_KEY);
+  } catch {
+    /* storage unavailable */
+  }
+  window.location.reload();
+}
+
+/** Play the notification sound at the current volume (Settings › Sound). */
+export function previewSound() {
+  const p = sys.getState().prefs;
+  if (p.sound) playNotice(p.volume);
 }

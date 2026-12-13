@@ -25,7 +25,10 @@ export type SystemAction =
   | { type: "restart" }
   | { type: "setPrefs"; prefs: Partial<Prefs> }
   | { type: "notify"; notice: Omit<Notice, "id"> }
-  | { type: "dismiss"; id: number };
+  | { type: "dismiss"; id: number }
+  | { type: "trash"; ids: string[] }
+  | { type: "restore"; ids: string[] }
+  | { type: "emptyTrash" };
 
 export const initialSystem: SystemState = {
   phase: "boot",
@@ -55,5 +58,13 @@ export function systemReducer(s: SystemState, a: SystemAction): SystemState {
     }
     case "dismiss":
       return { ...s, notices: s.notices.filter((n) => n.id !== a.id) };
+    case "trash": {
+      const add = [...new Set(a.ids)].filter((id) => !s.prefs.trash.includes(id));
+      return add.length ? { ...s, prefs: { ...s.prefs, trash: [...s.prefs.trash, ...add] } } : s;
+    }
+    case "restore":
+      return { ...s, prefs: { ...s.prefs, trash: s.prefs.trash.filter((id) => !a.ids.includes(id)) } };
+    case "emptyTrash":
+      return s.prefs.trash.length ? { ...s, prefs: { ...s.prefs, trash: [], purged: [...new Set([...s.prefs.purged, ...s.prefs.trash])] } } : s;
   }
 }
