@@ -1,0 +1,22 @@
+{
+  "slug": "mxr-bad-girl",
+  "title": "Bad Girl",
+  "artist": "MXR",
+  "folder": "productions",
+  "category": "Original Productions",
+  "year": 2022,
+  "artwork": {
+    "type": "image",
+    "src": "/media/audio/mxr-logo-art.jpg",
+    "alt": "MXR logo (no cover artwork for this track yet)",
+    "width": 1000,
+    "height": 1000
+  },
+  "rights": "owned",
+  "audio": {
+    "type": "audio",
+    "src": "/media/audio/mxr-bad-girl.m4a",
+    "duration": 447.73,
+    "peaks": "/media/audio/mxr-bad-girl.peaks.json"
+  }
+}

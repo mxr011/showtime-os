@@ -1,0 +1,21 @@
+{
+  "slug": "mxr-talk-about-you",
+  "title": "Talk About You",
+  "artist": "MXR",
+  "folder": "productions",
+  "category": "Original Productions",
+  "artwork": {
+    "type": "image",
+    "src": "/media/audio/mxr-talk-about-you.jpg",
+    "alt": "Talk About You cover artwork",
+    "width": 1000,
+    "height": 1000
+  },
+  "rights": "owned",
+  "audio": {
+    "type": "audio",
+    "src": "/media/audio/mxr-talk-about-you.m4a",
+    "duration": 440.685,
+    "peaks": "/media/audio/mxr-talk-about-you.peaks.json"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "mxr-another-land",
+  "title": "Another Land",
+  "artist": "MXR",
+  "folder": "productions",
+  "category": "Original Productions",
+  "artwork": {
+    "type": "image",
+    "src": "/media/audio/mxr-another-land.jpg",
+    "alt": "Another Land cover artwork",
+    "width": 1000,
+    "height": 1000
+  },
+  "rights": "owned",
+  "audio": {
+    "type": "audio",
+    "src": "/media/audio/mxr-another-land.m4a",
+    "duration": 258.16,
+    "peaks": "/media/audio/mxr-another-land.peaks.json"
+  }
+}

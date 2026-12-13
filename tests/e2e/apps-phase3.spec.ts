@@ -9,7 +9,7 @@ async function maximize(page: Page, app: string) {
 test("Music plays an owned track, scrubs, and keeps playing when minimised", async ({ page }) => {
   await startDesktop(page);
   await openFromDesktop(page, "music");
-  await page.getByTestId("track-sample-tone-study-1").click();
+  await page.getByTestId("track-mxr-another-land").click();
   const audio = page.getByTestId("music-audio");
   await expect(page.getByTestId("music")).toHaveAttribute("data-playing", "true");
   await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeGreaterThan(0.3);
@@ -40,12 +40,12 @@ test("Illustrator shows SVG layers that hide, select and switch to outline", asy
   await openFromDesktop(page, "illustrator");
   await maximize(page, "illustrator");
   const layers = page.getByTestId("ai-layers");
-  await expect(layers.locator('[data-layer="Mark"]')).toBeVisible();
-  const mark = page.locator('[data-ai-layer="1:Mark"]');
+  await expect(layers.locator('[data-layer="X"]')).toBeVisible();
+  const mark = page.locator('[data-ai-layer="1:X"]');
   await expect(mark).toBeVisible();
-  await page.getByRole("button", { name: "Hide Mark" }).click();
+  await page.getByRole("button", { name: "Hide X", exact: true }).click();
   await expect(mark).toBeHidden();
-  await page.getByRole("button", { name: "Show Mark" }).click();
+  await page.getByRole("button", { name: "Show X", exact: true }).click();
   await mark.click({ force: true });
   await expect(page.getByTestId("ai-selection")).toBeVisible();
   await page.getByRole("button", { name: "Outline", exact: true }).click();

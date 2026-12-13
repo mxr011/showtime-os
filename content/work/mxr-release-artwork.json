@@ -1,0 +1,163 @@
+{
+  "slug": "mxr-release-artwork",
+  "title": "MXR Release Artwork",
+  "year": 2026,
+  "summary": "Cover artwork for MXR singles and the album Music From My Bedroom, with vertical versions for stories and streaming canvases.",
+  "description": [
+    "Release artwork for MXR, Marlon's music project: singles, an album front cover and 9:16 versions for vertical placements."
+  ],
+  "role": [
+    "Cover artwork"
+  ],
+  "tags": [
+    "music",
+    "review-pending"
+  ],
+  "featured": false,
+  "order": 200,
+  "apps": [
+    {
+      "app": "photoshop",
+      "category": "Personal Projects"
+    }
+  ],
+  "archive": "personal-projects",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/mxr-release-artwork/thumb.jpg",
+    "alt": "Talk About You single cover",
+    "width": 960,
+    "height": 960
+  },
+  "media": [
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/talk-about-you.jpg",
+      "alt": "Talk About You single cover",
+      "width": 1600,
+      "height": 1600,
+      "caption": "Talk About You"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/talk-about-you-9x16.jpg",
+      "alt": "Talk About You cover, vertical 9:16 version",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Talk About You (9:16)"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/wait.jpg",
+      "alt": "Wait single cover",
+      "width": 1600,
+      "height": 1600,
+      "caption": "Wait"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/wait-9x16.jpg",
+      "alt": "Wait cover, vertical 9:16 version",
+      "width": 1080,
+      "height": 1920,
+      "caption": "Wait (9:16)"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/i-try.jpg",
+      "alt": "TRY single cover",
+      "width": 1600,
+      "height": 1600,
+      "caption": "TRY"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/music-from-my-bedroom.jpg",
+      "alt": "Music From My Bedroom album front cover",
+      "width": 1600,
+      "height": 1600,
+      "caption": "Music From My Bedroom"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/another-land.jpg",
+      "alt": "Another Land cover",
+      "width": 1000,
+      "height": 1000,
+      "caption": "Another Land"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/kuporona.jpg",
+      "alt": "Kuporona cover",
+      "width": 1600,
+      "height": 1600,
+      "caption": "Kuporona"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/summer-love.jpg",
+      "alt": "Summer Love cover",
+      "width": 1600,
+      "height": 1600,
+      "caption": "Summer Love"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/sunrise.jpg",
+      "alt": "Sunrise cover",
+      "width": 1600,
+      "height": 1600,
+      "caption": "Sunrise"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/waves.jpg",
+      "alt": "Waves cover",
+      "width": 1600,
+      "height": 1600,
+      "caption": "Waves"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/personal-touch.jpg",
+      "alt": "Personal Touch cover",
+      "width": 1600,
+      "height": 1600,
+      "caption": "Personal Touch"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/cant-run.jpg",
+      "alt": "Can't Run cover",
+      "width": 1425,
+      "height": 1426,
+      "caption": "Can't Run"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/animals.jpg",
+      "alt": "Animals cover",
+      "width": 550,
+      "height": 550,
+      "caption": "Animals"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/mxr-release-artwork/end-of-the-rainbow.jpg",
+      "alt": "End Of The Rainbow cover",
+      "width": 1254,
+      "height": 1254,
+      "caption": "End Of The Rainbow"
+    }
+  ],
+  "layers": [
+    "Title",
+    "Artist",
+    "Artwork",
+    "Background"
+  ],
+  "source": {
+    "kind": "original"
+  }
+}

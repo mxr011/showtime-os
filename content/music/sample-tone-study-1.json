@@ -19,5 +19,6 @@
     "src": "/media/audio/sample-tone-study-1.m4a",
     "duration": 36.4,
     "peaks": "/media/audio/sample-tone-study-1.peaks.json"
-  }
+  },
+  "draft": true
 }
