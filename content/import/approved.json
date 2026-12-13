@@ -1,4 +1,18 @@
 {
-  "$comment": "Slugs from project-showtime that Marlon has approved for the OS. Only these are imported. Optional per-entry overrides: { \"slug\": \"...\", \"apps\": [{ \"app\": \"premiere\", \"category\": \"Commercials\" }], \"archive\": \"commercial-work\" }.",
-  "approved": []
+  "$comment": "Slugs from project-showtime that Marlon has approved for the OS. Only these are imported. Optional per-entry overrides: { \"slug\": \"...\", \"apps\": [{ \"app\": \"premiere\", \"category\": \"Commercials\" }], \"archive\": \"commercial-work\" }. Approved by Marlon on 13 Dec 2026 (all 13 published candidates).",
+  "approved": [
+    "beats-studio-buds",
+    "kfc-add-hope",
+    "kfc-all-stars-roulette",
+    "kfc-music-comes-from-the-heart",
+    "kfc-streetwise-menu-panels",
+    "nike-af1-product-reveal",
+    "tanqueray-its-showtime",
+    "telkom-gceo-maestro-awards",
+    "vodacom-brand-manifesto",
+    "vodacom-nxtlvl-2",
+    "vodacom-social-set",
+    "vodapay-valentines-day",
+    "wimpy-engen-worth-the-stop"
+  ]
 }

@@ -1,0 +1,89 @@
+{
+  "slug": "kfc-streetwise-menu-panels",
+  "title": "Streetwise Menu Panels",
+  "year": 2025,
+  "summary": "Three animated in-store menu panels that move from bold product hero moments into live price boards.",
+  "description": [
+    "Animated menu screens for KFC's Streetwise value range. Each panel opens on a type-led product moment ('Heat,' 'Full on flavour,' 'Save big on your cravings') before resolving into a readable price board.",
+    "Three 16:9 panels designed to run as a set."
+  ],
+  "role": [
+    "Motion Design"
+  ],
+  "client": "KFC",
+  "credits": [
+    {
+      "role": "Agency",
+      "name": "Ogilvy"
+    }
+  ],
+  "tags": [],
+  "featured": true,
+  "order": 10,
+  "apps": [
+    {
+      "app": "after-effects",
+      "category": "Motion Design"
+    },
+    {
+      "app": "premiere",
+      "category": "Brand Films"
+    }
+  ],
+  "archive": "commercial-work",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/kfc-streetwise-menu-panels/thumb.jpg",
+    "alt": "KFC Streetwise menu panel: 'New launch' over fried chicken",
+    "width": 1920,
+    "height": 1080
+  },
+  "preview": {
+    "type": "video",
+    "src": "/media/work/kfc-streetwise-menu-panels/preview.mp4",
+    "mobileSrc": "/media/work/kfc-streetwise-menu-panels/preview-mobile.mp4",
+    "poster": "/media/work/kfc-streetwise-menu-panels/thumb.jpg",
+    "alt": "KFC Streetwise menu panel animation",
+    "width": 1280,
+    "height": 720,
+    "mode": "loop"
+  },
+  "media": [
+    {
+      "type": "video",
+      "src": "/media/work/kfc-streetwise-menu-panels/panel-2.mp4",
+      "poster": "/media/work/kfc-streetwise-menu-panels/panel-2.jpg",
+      "alt": "KFC Streetwise menu panel 2",
+      "width": 1920,
+      "height": 1080,
+      "mode": "film",
+      "caption": "Panel 2"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/kfc-streetwise-menu-panels/panel-1.mp4",
+      "poster": "/media/work/kfc-streetwise-menu-panels/panel-1.jpg",
+      "alt": "KFC Streetwise menu panel 1",
+      "width": 1920,
+      "height": 1080,
+      "mode": "film",
+      "caption": "Panel 1"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/kfc-streetwise-menu-panels/panel-3.mp4",
+      "poster": "/media/work/kfc-streetwise-menu-panels/panel-3.jpg",
+      "alt": "KFC Streetwise menu panel 3",
+      "width": 1920,
+      "height": 1080,
+      "mode": "film",
+      "caption": "Panel 3"
+    }
+  ],
+  "source": {
+    "kind": "import",
+    "repo": "project-showtime",
+    "slug": "kfc-streetwise-menu-panels",
+    "importedAt": "2026-12-13"
+  }
+}

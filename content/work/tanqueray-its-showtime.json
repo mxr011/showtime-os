@@ -1,0 +1,97 @@
+{
+  "slug": "tanqueray-its-showtime",
+  "title": "It's Showtime",
+  "year": 2025,
+  "summary": "A star-studded line-up reveal for the Tanqueray range, cut for four formats.",
+  "description": [
+    "A commercial that introduces the Tanqueray range as a cast taking the stage: ‘It’s showtime,’ then the star-studded line-up, then a clean sign-off on the seal.",
+    "Delivered in 16:9, 4:5, 1:1 and 9:16."
+  ],
+  "role": [
+    "Motion Design"
+  ],
+  "client": "Tanqueray",
+  "credits": [
+    {
+      "role": "Agency",
+      "name": "Ogilvy"
+    }
+  ],
+  "tags": [],
+  "featured": true,
+  "order": 30,
+  "apps": [
+    {
+      "app": "premiere",
+      "category": "Commercials"
+    },
+    {
+      "app": "after-effects",
+      "category": "Commercial Work"
+    }
+  ],
+  "archive": "commercial-work",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/tanqueray-its-showtime/thumb.jpg",
+    "alt": "Tanqueray: 'It's showtime' beside a bottle on signal green",
+    "width": 1920,
+    "height": 1080
+  },
+  "preview": {
+    "type": "video",
+    "src": "/media/work/tanqueray-its-showtime/preview.mp4",
+    "poster": "/media/work/tanqueray-its-showtime/thumb.jpg",
+    "alt": "Tanqueray It's Showtime spot",
+    "width": 1280,
+    "height": 720,
+    "mode": "loop"
+  },
+  "media": [
+    {
+      "type": "video",
+      "src": "/media/work/tanqueray-its-showtime/showtime-16x9.mp4",
+      "poster": "/media/work/tanqueray-its-showtime/showtime-16x9.jpg",
+      "alt": "Tanqueray It's Showtime, 16:9",
+      "width": 1920,
+      "height": 1080,
+      "mode": "film"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/tanqueray-its-showtime/showtime-4x5.mp4",
+      "poster": "/media/work/tanqueray-its-showtime/showtime-4x5.jpg",
+      "alt": "Tanqueray It's Showtime, 4:5",
+      "width": 1024,
+      "height": 1280,
+      "mode": "film",
+      "caption": "4:5"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/tanqueray-its-showtime/showtime-1x1.mp4",
+      "poster": "/media/work/tanqueray-its-showtime/showtime-1x1.jpg",
+      "alt": "Tanqueray It's Showtime, 1:1",
+      "width": 1080,
+      "height": 1080,
+      "mode": "film",
+      "caption": "1:1"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/tanqueray-its-showtime/showtime-9x16.mp4",
+      "poster": "/media/work/tanqueray-its-showtime/showtime-9x16.jpg",
+      "alt": "Tanqueray It's Showtime, 9:16",
+      "width": 720,
+      "height": 1280,
+      "mode": "film",
+      "caption": "9:16"
+    }
+  ],
+  "source": {
+    "kind": "import",
+    "repo": "project-showtime",
+    "slug": "tanqueray-its-showtime",
+    "importedAt": "2026-12-13"
+  }
+}

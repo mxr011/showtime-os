@@ -1,0 +1,129 @@
+{
+  "slug": "vodacom-social-set",
+  "title": "Vodacom Social Media Assets",
+  "year": 2025,
+  "summary": "Motion pieces for Vodacom’s own social pages: a device deal, the WhatsApp Channel launch, ‘All you need is love’, partner rewards and podcast voice notes.",
+  "description": [
+    "A run of short vertical motion pieces made for Vodacom’s own social media pages, covering a device deal, the Vodacom WhatsApp Channel announcement, ‘All you need is love’ and a partner rewards post.",
+    "For the Vodacom podcast push during International Women Inventors Month, each clip is framed as a playable voice note inside the Vodacom speech mark."
+  ],
+  "role": [
+    "Motion Design"
+  ],
+  "client": "Vodacom",
+  "credits": [
+    {
+      "role": "Agency",
+      "name": "Ogilvy"
+    }
+  ],
+  "tags": [],
+  "featured": false,
+  "order": 55,
+  "apps": [
+    {
+      "app": "after-effects",
+      "category": "Motion Design"
+    },
+    {
+      "app": "premiere",
+      "category": "Brand Films"
+    }
+  ],
+  "archive": "commercial-work",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/vodacom-social-set/preview.jpg",
+    "alt": "Four Vodacom social media assets side by side",
+    "width": 1920,
+    "height": 1080
+  },
+  "preview": {
+    "type": "video",
+    "src": "/media/work/vodacom-social-set/preview.mp4",
+    "mobileSrc": "/media/work/vodacom-social-set/preview-mobile.mp4",
+    "poster": "/media/work/vodacom-social-set/preview.jpg",
+    "alt": "Vodacom social media assets side by side",
+    "width": 1920,
+    "height": 1080,
+    "mode": "loop"
+  },
+  "media": [
+    {
+      "type": "video",
+      "src": "/media/work/vodacom-social-set/preview.mp4",
+      "mobileSrc": "/media/work/vodacom-social-set/preview-mobile.mp4",
+      "poster": "/media/work/vodacom-social-set/preview.jpg",
+      "alt": "Vodacom social media assets side by side",
+      "width": 1920,
+      "height": 1080,
+      "mode": "loop"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/vodacom-social-set/iphone-deal.mp4",
+      "poster": "/media/work/vodacom-social-set/iphone-deal.jpg",
+      "alt": "Vodacom device deal social spot",
+      "width": 720,
+      "height": 1280,
+      "mode": "film",
+      "caption": "Device deal"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/vodacom-social-set/all-you-need-is-love.mp4",
+      "poster": "/media/work/vodacom-social-set/all-you-need-is-love.jpg",
+      "alt": "Vodacom All you need is love",
+      "width": 720,
+      "height": 1280,
+      "mode": "film",
+      "caption": "All you need is love"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/vodacom-social-set/whatsapp-channel.mp4",
+      "poster": "/media/work/vodacom-social-set/whatsapp-channel.jpg",
+      "alt": "Vodacom WhatsApp Channel announcement",
+      "width": 720,
+      "height": 1280,
+      "mode": "film",
+      "caption": "WhatsApp Channel"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/vodacom-social-set/partners.mp4",
+      "poster": "/media/work/vodacom-social-set/partners.jpg",
+      "alt": "Vodacom partner rewards ad",
+      "width": 720,
+      "height": 1280,
+      "mode": "film",
+      "caption": "Partner rewards"
+    },
+    {
+      "type": "video",
+      "src": "/media/projects/vodacom-women-inventors-month/voice-note-hazel.mp4",
+      "poster": "/media/projects/vodacom-women-inventors-month/voice-note-hazel.jpg",
+      "alt": "Vodacom voice note: Hazel",
+      "width": 720,
+      "height": 1280,
+      "mode": "film",
+      "caption": "Podcast voice note: Hazel"
+    },
+    {
+      "type": "video",
+      "src": "/media/projects/vodacom-women-inventors-month/voice-note-luyanda.mp4",
+      "poster": "/media/projects/vodacom-women-inventors-month/voice-note-luyanda.jpg",
+      "alt": "Vodacom voice note: Luyanda",
+      "width": 720,
+      "height": 1280,
+      "mode": "film",
+      "caption": "Podcast voice note: Luyanda"
+    }
+  ],
+  "source": {
+    "kind": "import",
+    "repo": "project-showtime",
+    "slug": "vodacom-social-set",
+    "importedAt": "2026-12-13"
+  }
+}
