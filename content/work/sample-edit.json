@@ -1,0 +1,30 @@
+{
+  "slug": "sample-edit",
+  "title": "Sample Edit",
+  "sample": true,
+  "year": 2026,
+  "summary": "Development footage with sound and burned-in timecode, used to build the Premiere Pro timeline. Not portfolio work.",
+  "description": ["Generated test footage. Replace with approved work before release."],
+  "role": ["Sample"],
+  "featured": false,
+  "order": 9001,
+  "apps": [{ "app": "premiere", "category": "Showreels" }],
+  "archive": "personal-projects",
+  "thumbnail": { "type": "image", "src": "/media/work/sample-edit/poster.jpg", "alt": "Sample footage frame", "width": 1280, "height": 720 },
+  "media": [
+    {
+      "type": "video",
+      "src": "/media/work/sample-edit/film.mp4",
+      "scrubSrc": "/media/work/sample-edit/film.mp4",
+      "poster": "/media/work/sample-edit/poster.jpg",
+      "alt": "Sample footage: a slow graphite gradient with burned-in timecode",
+      "width": 1280,
+      "height": 720,
+      "duration": 12,
+      "hasAudio": true,
+      "mode": "film"
+    }
+  ],
+  "layers": ["V3 Titles", "V2 Grade", "V1 Footage", "A1 Tone 220 Hz", "A2 Tone 330 Hz"],
+  "source": { "kind": "original" }
+}

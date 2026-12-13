@@ -1,0 +1,4 @@
+{
+  "$comment": "Slugs from project-showtime that Marlon has approved for the OS. Only these are imported. Optional per-entry overrides: { \"slug\": \"...\", \"apps\": [{ \"app\": \"premiere\", \"category\": \"Commercials\" }], \"archive\": \"commercial-work\" }.",
+  "approved": []
+}
