@@ -78,7 +78,7 @@ export function MenuList({
       aria-label={label}
       tabIndex={-1}
       onKeyDown={onKeyDown}
-      className={`min-w-52 rounded-control border border-line-strong bg-g3/98 py-1 text-ui shadow-(--shadow-menu) outline-none ${className}`}
+      className={`min-w-52 rounded-control border border-line-strong bg-g3/98 py-1 text-ui shadow-(--shadow-menu) outline-none motion-safe:animate-[menu-in_120ms_var(--ease-out)] ${className}`}
     >
       {items.map((m, i) => {
         if (m.kind === "separator") return <div key={i} role="separator" className="my-1 h-px bg-line" />;

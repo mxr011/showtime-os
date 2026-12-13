@@ -1,7 +1,8 @@
 /**
  * System sounds, synthesised with Web Audio (no audio files to download).
  * Only ever called from a user gesture, so browsers allow playback.
- * Placeholder sound design: Phase 05 replaces these with designed sounds.
+ * Restraint: only start-up, notifications, emptying the bin and refusals make a sound;
+ * opening, closing and moving windows are silent, as on a real workstation.
  */
 import type { IdentityId } from "../identity";
 
@@ -84,12 +85,49 @@ export function playStartup(identity: IdentityId, volume: number) {
   }
 }
 
-/** A quiet tick for notifications. */
+function out(c: AudioContext, volume: number, level: number) {
+  const g = c.createGain();
+  g.gain.value = level * volume;
+  g.connect(c.destination);
+  return g;
+}
+
+/** Notification: two soft sine notes a fifth apart, the second slightly quieter. */
 export function playNotice(volume: number) {
   const c = audio();
   if (!c || volume <= 0) return;
-  const g = c.createGain();
-  g.gain.value = 0.25 * volume;
-  g.connect(c.destination);
-  tone(c, g, 880, c.currentTime, 0.25, 0.3);
+  const g = out(c, volume, 0.22);
+  const t = c.currentTime + 0.01;
+  tone(c, g, 784, t, 0.32, 0.32);
+  tone(c, g, 1175, t + 0.09, 0.42, 0.22);
+}
+
+/** Emptying the Recycle Bin: a short, soft paper rustle (band-passed noise, falling). */
+export function playEmptyBin(volume: number) {
+  const c = audio();
+  if (!c || volume <= 0) return;
+  const t = c.currentTime + 0.01;
+  const n = noise(c, 0.5);
+  const bp = c.createBiquadFilter();
+  bp.type = "bandpass";
+  bp.Q.value = 1.2;
+  bp.frequency.setValueAtTime(3200, t);
+  bp.frequency.exponentialRampToValueAtTime(900, t + 0.42);
+  const g = out(c, volume, 0.5);
+  const env = c.createGain();
+  env.gain.setValueAtTime(0, t);
+  env.gain.linearRampToValueAtTime(0.6, t + 0.03);
+  env.gain.exponentialRampToValueAtTime(0.001, t + 0.45);
+  n.connect(bp).connect(env).connect(g);
+  n.start(t);
+}
+
+/** Something can't be done (unknown command, protected file): a low, short double tap. */
+export function playRefuse(volume: number) {
+  const c = audio();
+  if (!c || volume <= 0) return;
+  const g = out(c, volume, 0.3);
+  const t = c.currentTime + 0.01;
+  tone(c, g, 196, t, 0.09, 0.5, "triangle");
+  tone(c, g, 165, t + 0.1, 0.12, 0.5, "triangle");
 }

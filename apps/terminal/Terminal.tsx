@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
-import { openApp, trashFiles, useArchive, useCatalog, useSearchIndex, useSystemInfo, useWindow, type AppProps } from "@/os/api";
+import { openApp, playSound, trashFiles, useArchive, useCatalog, useSearchIndex, useSystemInfo, useWindow, type AppProps } from "@/os/api";
 import { complete, displayPath, run, type Line, type ShellContext } from "@/lib/terminal/shell";
 import { useFocusOnMount } from "@/ui/editor/useSize";
 
@@ -77,6 +77,7 @@ export default function Terminal({ windowId, layout }: AppProps) {
     if (r.action?.type === "clear") return setEntries([]);
     if (r.action?.type === "exit") return close();
     push({ prompt, cmd: line, lines: r.out });
+    if (r.out.some((l) => l.tone === "error")) playSound("refuse");
     setCwd(r.cwd);
     if (r.action?.type === "open") openApp(r.action.appId, { docId: r.action.docId });
     if (r.action?.type === "trash") trashFiles(r.action.ids);

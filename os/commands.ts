@@ -27,8 +27,16 @@ export const commands = {
     const s = wm.getState();
     s.order.filter((id) => s.windows[id].appId === appId).forEach((id) => wm.dispatch({ type: "close", id }));
   },
+  /** close with a short fade (skipped under reduced motion); the store updates when it ends */
   closeWindow(id = focused()) {
-    if (id) wm.dispatch({ type: "close", id });
+    if (!id) return;
+    const el = document.querySelector<HTMLElement>(`.os-window[data-window-id="${id}"]`);
+    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!el || still || el.dataset.closing) return wm.dispatch({ type: "close", id });
+    el.dataset.closing = "true";
+    el.style.pointerEvents = "none";
+    const anim = el.animate([{ opacity: 1, scale: "1" }, { opacity: 0, scale: "0.97" }], { duration: 130, easing: "cubic-bezier(0.65, 0, 0.35, 1)", fill: "forwards" });
+    anim.finished.then(() => wm.dispatch({ type: "close", id }), () => wm.dispatch({ type: "close", id }));
   },
   minimizeWindow(id = focused()) {
     if (id) wm.dispatch({ type: "minimize", id });
