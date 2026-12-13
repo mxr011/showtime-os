@@ -5,8 +5,9 @@
  */
 import { createContext, useContext, useEffect, type RefObject } from "react";
 import type { Catalog } from "@/lib/content/types";
-import { getApp, openSpec } from "./registry";
-import { sys, useWM, wm } from "./store";
+import { sys, useSystem, useWM, wm } from "./store";
+import { IDENTITIES } from "./identity";
+import { APPS, getApp, openSpec } from "./registry";
 import { MediaSession } from "./media/MediaSession";
 import type { Notice } from "./store/system";
 
@@ -63,4 +64,22 @@ export function useMediaElement(ref: RefObject<HTMLMediaElement | null>, opts: {
     if (!el) return;
     return MediaSession.register(el, { background });
   }, [ref, background]);
+}
+
+/* ----------------------------------------------------------------- system */
+
+/** What the system knows about itself, for About This Computer. Read-only. */
+export function useSystemInfo() {
+  const identity = useSystem((s) => s.prefs.identity);
+  const windows = useWM((s) => s.order.length);
+  const id = IDENTITIES[identity];
+  return {
+    identity,
+    name: id.name,
+    version: id.version,
+    build: id.build,
+    tagline: id.tagline,
+    apps: APPS.map((a) => ({ id: a.id, name: a.name, phase: a.phase, simulates: a.simulates })),
+    openWindows: windows,
+  };
 }

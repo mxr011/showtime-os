@@ -1,0 +1,50 @@
+{
+  "slug": "sample-vector",
+  "title": "Sample Mark Study",
+  "sample": true,
+  "year": 2026,
+  "summary": "Generated vector artboards used to build the Illustrator artboard view, layers and outline mode. Not portfolio work.",
+  "description": [
+    "Generated test artwork drawn for this computer. Replace with approved identity work before release."
+  ],
+  "role": [
+    "Sample"
+  ],
+  "featured": false,
+  "order": 9004,
+  "apps": [
+    {
+      "app": "illustrator",
+      "category": "Logo Systems"
+    }
+  ],
+  "archive": "personal-projects",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/sample-vector/artboard-1.svg",
+    "alt": "Sample mark on a construction grid",
+    "width": 1600,
+    "height": 1000
+  },
+  "media": [
+    {
+      "type": "image",
+      "src": "/media/work/sample-vector/artboard-1.svg",
+      "alt": "Sample mark on a construction grid",
+      "width": 1600,
+      "height": 1000,
+      "caption": "Construction"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/sample-vector/artboard-2.svg",
+      "alt": "Sample reversed lock-up and palette",
+      "width": 1600,
+      "height": 1000,
+      "caption": "Lock-up and palette"
+    }
+  ],
+  "source": {
+    "kind": "original"
+  }
+}

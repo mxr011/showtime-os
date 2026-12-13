@@ -1,0 +1,53 @@
+{
+  "slug": "read-me",
+  "title": "Read Me",
+  "sample": true,
+  "approved": false,
+  "folder": "notes",
+  "category": "Notes",
+  "format": "word",
+  "date": "2026-12-13",
+  "summary": "What this computer is and how to find your way around it.",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Read Me",
+      "level": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "This is a working computer in your browser. The portfolio lives inside it: open the apps on the desktop or in the dock to find the work."
+    },
+    {
+      "type": "heading",
+      "text": "Where things are",
+      "level": 2
+    },
+    {
+      "type": "list",
+      "items": [
+        "Premiere Pro: films and edits, as sequences you can scrub.",
+        "After Effects: motion work, as compositions with their layers.",
+        "Photoshop and Illustrator: stills and vector artboards.",
+        "Music: productions and sets, which keep playing while you work.",
+        "About This Computer: who this computer belongs to."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Keyboard",
+      "level": 2
+    },
+    {
+      "type": "list",
+      "items": [
+        "Alt + ` cycles windows, Alt + W closes, Alt + M minimises.",
+        "In the editors: Space plays, arrows step frames."
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "SAMPLE: this note is development content and will be replaced or approved before release."
+    }
+  ]
+}

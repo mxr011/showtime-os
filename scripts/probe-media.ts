@@ -66,5 +66,33 @@ for (const name of fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort()
     if (!check) fs.writeFileSync(p, JSON.stringify(rec, null, 2) + "\n");
   }
 }
+// music: owned audio gets its real duration and a waveform
+const musicDir = path.join(root, "content/music");
+for (const name of fs.existsSync(musicDir) ? fs.readdirSync(musicDir).filter((f) => f.endsWith(".json")).sort() : []) {
+  const p = path.join(musicDir, name);
+  const rec = JSON.parse(fs.readFileSync(p, "utf8"));
+  const a = rec.audio;
+  if (!a || !a.src?.startsWith("/")) continue;
+  const file = path.join(root, "public", a.src);
+  if (!fs.existsSync(file)) continue;
+  const { duration } = probe(file);
+  const peaksSrc = a.src.replace(/\.\w+$/, ".peaks.json");
+  let dirty = false;
+  if (a.duration !== duration) {
+    a.duration = duration;
+    dirty = true;
+  }
+  if (a.peaks !== peaksSrc || !fs.existsSync(path.join(root, "public", peaksSrc))) {
+    if (!check) fs.writeFileSync(path.join(root, "public", peaksSrc), JSON.stringify(peaks(file)));
+    a.peaks = peaksSrc;
+    dirty = true;
+  }
+  if (dirty) {
+    changed++;
+    console.log(`${check ? "✗ out of date" : "✓ updated"}  music/${name}`);
+    if (!check) fs.writeFileSync(p, JSON.stringify(rec, null, 2) + "\n");
+  }
+}
+
 console.log(changed ? `${changed} record(s) ${check ? "need probing" : "updated"}` : "All video durations up to date");
 if (check && changed) process.exit(1);

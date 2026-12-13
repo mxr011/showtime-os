@@ -11,5 +11,5 @@ export const manifest: AppManifest = {
   desktop: true,
   dock: true,
   phase: 3,
-  load: () => import("@/ui/AppPending"),
+  load: () => import("./Music"),
 };

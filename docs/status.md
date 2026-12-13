@@ -10,6 +10,8 @@ Updated 2026-12-13.
 - **Deployment:** Vercel project `showtime-os` (team MXR World) builds previews; `vercel.json` pins framework, install and build so dashboard overrides can't break them.
 - **Phase 02:** shared editing layer (`lib/edit/sequence.ts` pure model, `ui/editor/` Transport clock, panels, ruler, waveform, info). **Premiere Pro:** project bins by category, sequences built from each project's real media, program monitor, timeline with filmstrip clips and real waveforms, scrub/seek, frame step, edit jumps, J/K/L, zoom (keys, slider, Alt-wheel, zoom tool), hand tool, linked Vimeo films, audio meters from real peaks. **After Effects:** compositions by category, viewer with transparency grid and safe zones, layer timeline whose eye/solo switches change what plays, looping preview. **Photoshop:** Recent home, document tabs, layers from real stills with visibility and opacity, pan/zoom, eyedropper sampling real pixels. Compact layouts on phones.
 
+- **Phase 03:** **Illustrator** (artboards on a pasteboard, SVG groups as real layers with visibility and selection bounds, Outline view Ctrl/⌘ Y, pan/zoom, artboard navigation); **Documents** (folders, page reader with zoom, slide decks with thumbnail rail and keyboard); **Music** (library folders, owned audio as background media that keeps playing when minimised, real-waveform scrubber, repeat, volume, OS media keys; embeds for third-party material); **About This Computer** (system overview, profile, contact, credits and non-affiliation); **Experiments** (category filter, hover previews, viewer). `useSystemInfo()` added to `os/api.ts`. Development content: `sample-vector`, `sample-motion` (Experiments only), two documents, two generated tone tracks; profile drafted from the published Showtime About copy (kept `sample` until Marlon confirms).
+
 ## Outstanding
 - Identity: Kelvin is the working look (13 Dec); Marlon wants it closer to Windows later. Final name/mark still open, review switcher stays until then.
 - Some imported projects may become richer "premium" profiles (Marlon, 13 Dec): to define.
@@ -22,5 +24,7 @@ Updated 2026-12-13.
 - The desktop shell is mouse/keyboard-first; tablets in portrait below 768 px get the mobile shell.
 - Test Pattern is a development app and must be removed before release.
 
+- Real content for Illustrator, Documents, Music and Experiments (all currently samples), plus skills, software and experience for the profile.
+
 ## Next
-Phase 03: Illustrator, Documents, Music Player, About This Computer, Experiments.
+Phase 04: File Explorer (Creative Archive), Terminal, Settings, Recycle Bin, search.

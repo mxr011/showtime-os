@@ -3,7 +3,7 @@ import { useEffect, useRef } from "react";
 import { loadPeaks } from "./peaks";
 
 /** Real waveform from pre-computed peaks (npm run probe:media), drawn to canvas. */
-export function Waveform({ src, width, height }: { src: string; width: number; height: number }) {
+export function Waveform({ src, width, height, color = "rgba(10, 30, 18, 0.75)" }: { src: string; width: number; height: number; color?: string }) {
   const ref = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
     let live = true;
@@ -16,7 +16,8 @@ export function Waveform({ src, width, height }: { src: string; width: number; h
       c.height = Math.round(height * dpr);
       const g = c.getContext("2d")!;
       g.clearRect(0, 0, c.width, c.height);
-      g.fillStyle = "rgba(10, 30, 18, 0.75)";
+      const m = /^var\((--[\w-]+)\)$/.exec(color);
+      g.fillStyle = m ? getComputedStyle(c).getPropertyValue(m[1]).trim() || "#fff" : color;
       const mid = c.height / 2;
       const n = data.peaks.length;
       for (let x = 0; x < cw; x++) {
@@ -31,6 +32,6 @@ export function Waveform({ src, width, height }: { src: string; width: number; h
     return () => {
       live = false;
     };
-  }, [src, width, height]);
+  }, [src, width, height, color]);
   return <canvas ref={ref} className="absolute inset-0" style={{ width, height }} aria-hidden="true" />;
 }

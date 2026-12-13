@@ -1,10 +1,36 @@
 {
   "sample": true,
   "name": "Marlon Mosadi",
-  "disciplines": ["SAMPLE: disciplines are confirmed by Marlon before release"],
-  "background": ["SAMPLE: the profile is written or approved by Marlon before release."],
+  "disciplines": [
+    "Motion Design",
+    "Animation",
+    "Video Editing",
+    "Kinetic Typography",
+    "Social & Digital Content",
+    "UI & Data Motion"
+  ],
+  "background": [
+    "I’m Marlon Mosadi, a motion designer, animator and video editor. I make type, image and edit move with intent.",
+    "I’ve worked with agencies including Ogilvy, VML and Boomtown on campaigns for brands such as Vodacom, KFC, Tanqueray and Wimpy: commercials, in-store screens and the social feeds where most people actually watch.",
+    "Most of the work is built for motion first: kinetic type, product moments that land on the beat, app walkthroughs and numbers that read at a glance. Some of it is led by the edit, like the film for Vodacom’s brand manifesto launch."
+  ],
   "skills": [],
   "software": [],
   "experience": [],
-  "links": []
+  "location": "Johannesburg, South Africa",
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/marlon-mosadi-89329275/"
+    },
+    {
+      "label": "Behance",
+      "url": "https://www.behance.net/marlonmosadi"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://marlon-mosadi.vercel.app"
+    }
+  ],
+  "availability": "Available now for new projects and roles"
 }

@@ -12,5 +12,5 @@ export const manifest: AppManifest = {
   dock: true,
   phase: 3,
   simulates: "Adobe Illustrator",
-  load: () => import("@/ui/AppPending"),
+  load: () => import("./Illustrator"),
 };

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <g id="Background"><rect width="1600" height="1000" fill="#151517"/></g>
+  <g id="Colour" >
+    <rect x="160" y="620" width="300" height="220" fill="#e3a25d"/>
+    <rect x="490" y="620" width="300" height="220" fill="#f4f1ea"/>
+    <rect x="820" y="620" width="300" height="220" fill="#3a3a40"/>
+    <rect x="1150" y="620" width="300" height="220" fill="#76767c"/>
+  </g>
+  <g id="Mark (reversed)">
+    <path d="M330 470V190L470 330 610 190V470" fill="none" stroke="#f4f1ea" stroke-width="48" stroke-linecap="square"/>
+    <circle cx="470" cy="470" r="19" fill="#e3a25d"/>
+  </g>
+  <g id="Type" font-family="Helvetica, Arial, sans-serif" fill="#f4f1ea">
+    <text x="760" y="300" font-size="64" font-weight="700" letter-spacing="6">SAMPLE</text>
+    <text x="760" y="370" font-size="28" letter-spacing="4" fill="#a1a1a6">Lock-up and palette study</text>
+    <text x="760" y="460" font-size="20" letter-spacing="3" fill="#76767c">GENERATED TEST ARTWORK · NOT PORTFOLIO WORK</text>
+  </g>
+</svg>

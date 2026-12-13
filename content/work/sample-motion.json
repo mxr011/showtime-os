@@ -3,7 +3,7 @@
   "title": "Sample Motion Loop",
   "sample": true,
   "year": 2026,
-  "summary": "A generated cellular pattern loop used to build the After Effects composition viewer. Not portfolio work.",
+  "summary": "A generated cellular pattern loop used to build the Experiments viewer. Not portfolio work.",
   "description": [
     "Generated test animation. Replace with approved work before release."
   ],
@@ -13,10 +13,6 @@
   "featured": false,
   "order": 9002,
   "apps": [
-    {
-      "app": "after-effects",
-      "category": "Experimental Motion"
-    },
     {
       "app": "experiments",
       "category": "Creative Coding"
@@ -62,6 +58,5 @@
   ],
   "source": {
     "kind": "original"
-  },
-  "draft": true
+  }
 }
