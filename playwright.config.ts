@@ -13,6 +13,6 @@ export default defineConfig({
   retries: process.env.CI ? 1 : 0,
   reporter: [["list"]],
   use: { baseURL: `http://localhost:${PORT}`, trace: "off", viewport: { width: 1440, height: 900 } },
-  webServer: { command: `npx next start -p ${PORT}`, port: PORT, reuseExistingServer: false // always serve the build just made; a stale server serves old CSS chunks, timeout: 60_000 },
+  webServer: { command: `npx next start -p ${PORT}`, port: PORT, reuseExistingServer: false, timeout: 60_000 }, // always serve the build just made: a stale server serves old CSS chunks
   projects: [{ name: "chromium", use: { ...devices["Desktop Chrome"], viewport: { width: 1440, height: 900 } } }],
 });
