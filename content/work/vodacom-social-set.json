@@ -46,7 +46,9 @@
     "alt": "Vodacom social media assets side by side",
     "width": 1920,
     "height": 1080,
-    "mode": "loop"
+    "mode": "loop",
+    "duration": 8,
+    "hasAudio": false
   },
   "media": [
     {
@@ -57,7 +59,9 @@
       "alt": "Vodacom social media assets side by side",
       "width": 1920,
       "height": 1080,
-      "mode": "loop"
+      "mode": "loop",
+      "duration": 8,
+      "hasAudio": false
     },
     {
       "type": "video",
@@ -67,7 +71,10 @@
       "width": 720,
       "height": 1280,
       "mode": "film",
-      "caption": "Device deal"
+      "caption": "Device deal",
+      "duration": 29.056,
+      "hasAudio": true,
+      "peaks": "/media/work/vodacom-social-set/iphone-deal.peaks.json"
     },
     {
       "type": "video",
@@ -77,7 +84,10 @@
       "width": 720,
       "height": 1280,
       "mode": "film",
-      "caption": "All you need is love"
+      "caption": "All you need is love",
+      "duration": 25.045,
+      "hasAudio": true,
+      "peaks": "/media/work/vodacom-social-set/all-you-need-is-love.peaks.json"
     },
     {
       "type": "video",
@@ -87,7 +97,10 @@
       "width": 720,
       "height": 1280,
       "mode": "film",
-      "caption": "WhatsApp Channel"
+      "caption": "WhatsApp Channel",
+      "duration": 15.04,
+      "hasAudio": true,
+      "peaks": "/media/work/vodacom-social-set/whatsapp-channel.peaks.json"
     },
     {
       "type": "video",
@@ -97,7 +110,10 @@
       "width": 720,
       "height": 1280,
       "mode": "film",
-      "caption": "Partner rewards"
+      "caption": "Partner rewards",
+      "duration": 7.04,
+      "hasAudio": true,
+      "peaks": "/media/work/vodacom-social-set/partners.peaks.json"
     },
     {
       "type": "video",
@@ -107,7 +123,10 @@
       "width": 720,
       "height": 1280,
       "mode": "film",
-      "caption": "Podcast voice note: Hazel"
+      "caption": "Podcast voice note: Hazel",
+      "duration": 35.008,
+      "hasAudio": true,
+      "peaks": "/media/projects/vodacom-women-inventors-month/voice-note-hazel.peaks.json"
     },
     {
       "type": "video",
@@ -117,7 +136,10 @@
       "width": 720,
       "height": 1280,
       "mode": "film",
-      "caption": "Podcast voice note: Luyanda"
+      "caption": "Podcast voice note: Luyanda",
+      "duration": 35.008,
+      "hasAudio": true,
+      "peaks": "/media/projects/vodacom-women-inventors-month/voice-note-luyanda.peaks.json"
     }
   ],
   "source": {

@@ -21,6 +21,7 @@ export type VideoMedia = {
   src: string;            // H.264 MP4, local or https
   mobileSrc?: string;     // lighter encode for phones
   scrubSrc?: string;      // short-GOP encode for timeline scrubbing (scripts/media.sh scrub)
+  peaks?: string;         // waveform JSON {pps, peaks[]} for timelines (npm run probe:media)
   poster: string;         // always required: first paint, reduced motion, fallback
   alt: string;
   width: number;

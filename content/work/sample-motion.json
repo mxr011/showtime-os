@@ -38,7 +38,8 @@
     "width": 1280,
     "height": 720,
     "duration": 8,
-    "mode": "loop"
+    "mode": "loop",
+    "hasAudio": false
   },
   "media": [
     {
@@ -49,7 +50,8 @@
       "width": 1280,
       "height": 720,
       "duration": 8,
-      "mode": "loop"
+      "mode": "loop",
+      "hasAudio": false
     }
   ],
   "layers": [

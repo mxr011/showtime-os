@@ -12,5 +12,5 @@ export const manifest: AppManifest = {
   dock: true,
   phase: 2,
   simulates: "Adobe Premiere Pro",
-  load: () => import("@/ui/AppPending"),
+  load: () => import("./Premiere"),
 };

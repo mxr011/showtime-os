@@ -55,7 +55,9 @@
     "alt": "GCEO Maestro Awards case film excerpt",
     "width": 1280,
     "height": 720,
-    "mode": "loop"
+    "mode": "loop",
+    "duration": 8,
+    "hasAudio": false
   },
   "media": [
     {
@@ -66,7 +68,10 @@
       "alt": "Telkom GCEO Maestro Awards case-study film for BlackSwan, with sound",
       "width": 1280,
       "height": 720,
-      "mode": "film"
+      "mode": "film",
+      "duration": 140.053,
+      "hasAudio": true,
+      "peaks": "/media/work/telkom-gceo-maestro-awards/film.peaks.json"
     }
   ],
   "source": {

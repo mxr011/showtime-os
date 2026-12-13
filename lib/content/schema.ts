@@ -41,6 +41,8 @@ function checkVideo(v: Obj, at: string, i: Issues) {
   checkSrc(v.poster, `${at}.poster`, i);
   if (v.mobileSrc !== undefined) checkSrc(v.mobileSrc, `${at}.mobileSrc`, i);
   if (v.scrubSrc !== undefined) checkSrc(v.scrubSrc, `${at}.scrubSrc`, i);
+  if (v.peaks !== undefined) checkSrc(v.peaks, `${at}.peaks`, i);
+  if (v.duration !== undefined) i.req(isNum(v.duration) && v.duration > 0, `${at}.duration must be a positive number`);
   i.req(isStr(v.alt), `${at}.alt is required`);
   i.req(isNum(v.width) && isNum(v.height), `${at}: real width/height required`);
   if (v.mode !== undefined) i.req(v.mode === "loop" || v.mode === "film", `${at}.mode must be "loop" or "film"`);

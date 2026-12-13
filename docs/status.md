@@ -6,16 +6,21 @@ Updated 2026-12-13.
 - **Phase 00:** repository and structure; design tokens (graphite foundation + three identity token sets); content model, validator and production sample guard; one-way import script with approval list and report (13 candidates, 7 excluded drafts, 0 approved); sample content (3 records, labelled); unit tests (`node:test`) and end-to-end tests (Playwright); ADRs 0001–0005; README and CLAUDE.md; three identity directions, live and switchable; initial icon direction (original tiles per identity).
 - **Phase 01:** boot sequence (3.6 s first visit, 1.1 s returning, still frame under reduced motion, skip with any key or click, credit line); desktop shell with code-drawn wallpapers (3 per identity); system bar with system, app, File, Window and Help menus and a minute-aligned clock; dock/taskbar with running and focus indicators and context menus; desktop icons (select, double-click, tap, keyboard, right-click); window manager (open, close, minimise, maximise, restore, drag, resize from 8 edges, focus and stacking, cycling, shortcuts, clamping on screen changes, drag-from-maximised); notifications; session restore per tab; mobile shell (home grid, full-screen apps, home, app switcher); Test Pattern development app.
 
+- **Content:** all 13 published Showtime projects imported (approved 13 Dec); development samples `sample-edit`, `sample-motion` set to draft. Real durations, audio flags and waveforms via `npm run probe:media`.
+- **Deployment:** Vercel project `showtime-os` (team MXR World) builds previews; `vercel.json` pins framework, install and build so dashboard overrides can't break them.
+- **Phase 02:** shared editing layer (`lib/edit/sequence.ts` pure model, `ui/editor/` Transport clock, panels, ruler, waveform, info). **Premiere Pro:** project bins by category, sequences built from each project's real media, program monitor, timeline with filmstrip clips and real waveforms, scrub/seek, frame step, edit jumps, J/K/L, zoom (keys, slider, Alt-wheel, zoom tool), hand tool, linked Vimeo films, audio meters from real peaks. **After Effects:** compositions by category, viewer with transparency grid and safe zones, layer timeline whose eye/solo switches change what plays, looping preview. **Photoshop:** Recent home, document tabs, layers from real stills with visibility and opacity, pan/zoom, eyedropper sampling real pixels. Compact layouts on phones.
+
 ## Outstanding
-- Vercel project connection (Marlon: dashboard import) and first preview.
-- Identity decision (name, mark, accent) → then remove the review switcher.
-- Content approval list for the Showtime import.
-- Phase 02: Premiere Pro, After Effects, Photoshop with shared VideoSurface / Timeline / PlaybackControls and media e2e tests.
+- Identity: Kelvin is the working look (13 Dec); Marlon wants it closer to Windows later. Final name/mark still open, review switcher stays until then.
+- Some imported projects may become richer "premium" profiles (Marlon, 13 Dec): to define.
+- Photoshop shows stills from films under "Film stills"; real key visuals/compositing work to be supplied.
 
 ## Known issues
 - Startup and notification sounds are synthesised placeholders (Phase 05 sound design).
+- Timeline scrubbing seeks the delivery files (keyframes every 2–10 s); `scrubSrc` short-GOP encodes would make it frame-accurate during drags at the cost of extra media weight.
+- Razor, Type, Marquee and Brush tools are shown disabled (honest about scope).
 - The desktop shell is mouse/keyboard-first; tablets in portrait below 768 px get the mobile shell.
 - Test Pattern is a development app and must be removed before release.
 
 ## Next
-Phase 02, starting with the shared media components and Premiere Pro.
+Phase 03: Illustrator, Documents, Music Player, About This Computer, Experiments.

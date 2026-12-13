@@ -30,6 +30,7 @@ Next 16: `next lint` is gone (ESLint CLI); `images.qualities` is restricted to `
 | `npm test` | Unit tests (`node:test`, no dependency) |
 | `npm run validate` / `validate:production` | Content + media checks / also fails on sample content |
 | `npm run import:showtime -- --from ../project-showtime` | One-way import of **approved** projects; always rewrites `content/import/report.md` |
+| `npm run probe:media` (`-- --check`) | Fill video `duration`/`hasAudio` and write real waveform `peaks` files (ffprobe/ffmpeg). Run after every import |
 | `scripts/media.sh film|loop|mobile|still|composite|scrub|audio|peaks|info` | ffmpeg presets (`scrub` = short-GOP encode for timelines) |
 
 ## Architecture: three layers, one-way dependencies
@@ -42,6 +43,7 @@ content (lib/content, content/)  ←  apps (apps/*)  ←  os (os/*)
 - **OS (`os/`)**: `store/` (createStore + pure reducers: `windows.ts`, `system.ts`; React bindings in `store/index.ts`), `boot/`, `shell/` (`OS.tsx` root island, `DesktopShell`, `MobileShell` < 48rem, `useViewport`), `desktop/` (icons, wallpapers), `window/` (Window, WindowLayer, AppHost, pure `gestures.ts`), `dock/`, `systembar/`, `menus/` (MenuList, ContextMenu), `notifications/`, `media/` (MediaSession, synthesised sounds), `registry.ts`, `commands.ts`, `keyboard.ts`, `persistence.ts`, `identity.ts`, **`api.ts` = the only OS surface apps may import** (`useWindow`, `openApp`, `notify`, `useCatalog`, `useMediaElement`).
 - **Apps (`apps/<id>/`)**: `manifest.ts` (id, name, icon, sizes, singleInstance, desktop/dock, phase, `simulates`, `load`) + the view. The view is code-split (`lazy(manifest.load)`), loaded on first open. **Apps never import other apps.** Unbuilt apps load `ui/AppPending`.
 - **Content (`lib/content/`, `content/`)**: `types.ts` (Work, DocumentRecord, Track, Profile, Catalog, app categories, archive folders), `schema.ts` (validator), `load.ts` (fs; server/scripts only), `queries.ts` (pure, for apps), `archive.ts` (Creative Archive virtual file system for File Explorer). Records: `content/work/<slug>.json`, `content/documents/`, `content/music/`, `content/profile.json`.
+- **Editing layer (Phase 02):** `lib/edit/sequence.ts` (pure: sequences, edit points, timecode, ruler steps; unit-tested) and `ui/editor/` (`Transport` playback clock: one reused `<video>`, coalesced scrub seeks, DOM writers via `useTimeWriter` so playback never re-renders React; `Panel`, `ToolButton`, `NotAffiliated`, `Ruler`, `Waveform`, `WorkInfo`, icons). Creative apps build on these, never on each other.
 - `app/page.tsx` loads the catalog on the server and passes it to `<OS>`; apps read it with `useCatalog()` + query functions.
 
 ### Window manager rules
@@ -61,7 +63,7 @@ Graphite ramp `g0…g6` · text `fg` / `muted` (≥ 4.5:1) / `faint` (disabled/d
 ## Content workflow
 1. Marlon approves a project → add its slug to `content/import/approved.json` (optionally `apps`/`archive` overrides).
 2. `npm run import:showtime -- --from ../project-showtime` copies JSON + media (paths `/media/projects/x` → `/media/work/x`) and rewrites the report.
-3. `npm run check`, review, commit on a `content/...` branch.
+3. `npm run probe:media` (durations, audio, waveforms), then `npm run check`, review, commit on a `content/...` branch.
 New original records: copy a sample, set real facts, remove `sample`, place it with `apps[]` and `archive`.
 
 ## Media

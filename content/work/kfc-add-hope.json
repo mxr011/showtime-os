@@ -46,7 +46,9 @@
     "alt": "KFC Add Hope stats animations side by side",
     "width": 1920,
     "height": 1080,
-    "mode": "loop"
+    "mode": "loop",
+    "duration": 10,
+    "hasAudio": false
   },
   "media": [
     {
@@ -57,7 +59,9 @@
       "alt": "KFC Add Hope stats animations side by side",
       "width": 1920,
       "height": 1080,
-      "mode": "loop"
+      "mode": "loop",
+      "duration": 10,
+      "hasAudio": false
     },
     {
       "type": "video",
@@ -67,7 +71,10 @@
       "width": 1080,
       "height": 1080,
       "mode": "film",
-      "caption": "Direction 1"
+      "caption": "Direction 1",
+      "duration": 27.05,
+      "hasAudio": true,
+      "peaks": "/media/work/kfc-add-hope/stats-1.peaks.json"
     },
     {
       "type": "video",
@@ -77,7 +84,10 @@
       "width": 1080,
       "height": 1080,
       "mode": "film",
-      "caption": "Direction 2"
+      "caption": "Direction 2",
+      "duration": 27.05,
+      "hasAudio": true,
+      "peaks": "/media/work/kfc-add-hope/stats-2.peaks.json"
     }
   ],
   "source": {

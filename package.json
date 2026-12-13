@@ -15,6 +15,7 @@
     "validate": "node --experimental-strip-types --no-warnings=ExperimentalWarning scripts/validate-content.ts",
     "validate:production": "node --experimental-strip-types --no-warnings=ExperimentalWarning scripts/validate-content.ts --production",
     "import:showtime": "node --experimental-strip-types --no-warnings=ExperimentalWarning scripts/import-showtime.ts",
+    "probe:media": "node --experimental-strip-types --no-warnings=ExperimentalWarning scripts/probe-media.ts",
     "test": "node --experimental-strip-types --no-warnings=ExperimentalWarning --test \"tests/unit/**/*.test.ts\"",
     "test:e2e": "playwright test --trace off",
     "check": "npm run validate && npm run typecheck && npm run lint && npm test",

@@ -37,7 +37,8 @@
       "height": 720,
       "duration": 12,
       "hasAudio": true,
-      "mode": "film"
+      "mode": "film",
+      "peaks": "/media/work/sample-edit/film.peaks.json"
     }
   ],
   "layers": [
