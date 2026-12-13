@@ -8,6 +8,7 @@ import { IDENTITIES, IDENTITY_IDS } from "../identity";
 import { notify } from "../api";
 import { Mark } from "@/ui/Mark";
 import { Clock } from "./Clock";
+import { toggleSearch } from "../search/searchState";
 
 export const SYSTEM_BAR_H = 28;
 
@@ -44,6 +45,9 @@ export function SystemBar() {
       items: () => [
         { label: "About This Computer", onSelect: () => commands.launch("about") },
         { label: "Settings…", onSelect: () => commands.launch("settings") },
+        { label: "Files", onSelect: () => commands.launch("explorer") },
+        { label: "Terminal", onSelect: () => commands.launch("terminal") },
+        { label: "Search…", shortcut: "Alt S", onSelect: () => toggleSearch() },
         { kind: "separator" },
         { kind: "label", label: "Identity (under review)" },
         ...IDENTITY_IDS.map((id) => ({
@@ -155,6 +159,12 @@ export function SystemBar() {
         <span className="meta hidden text-faint sm:inline" title="Development build">
           {idn.version} · dev
         </span>
+        <button type="button" onClick={toggleSearch} aria-label="Search (Alt+S)" title="Search (Alt+S)" className="grid size-6 place-items-center rounded-control text-muted hover:bg-g4 hover:text-fg" data-testid="search-button">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6" />
+            <path d="m15 15 5 5" />
+          </svg>
+        </button>
         <Clock />
       </div>
     </header>

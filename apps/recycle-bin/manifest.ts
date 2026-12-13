@@ -11,5 +11,5 @@ export const manifest: AppManifest = {
   desktop: true,
   dock: true,
   phase: 4,
-  load: () => import("@/ui/AppPending"),
+  load: () => import("./RecycleBin"),
 };

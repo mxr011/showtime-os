@@ -7,6 +7,7 @@ import { WindowLayer } from "../window/WindowLayer";
 import { SystemBar, SYSTEM_BAR_H } from "../systembar/SystemBar";
 import { Dock, DOCK_H } from "../dock/Dock";
 import { Notifications } from "../notifications/Notifications";
+import { SearchOverlay } from "../search/SearchOverlay";
 
 /** The work area is the screen between the system bar and the dock. Kept in sync with the viewport. */
 function measureArea() {
@@ -42,6 +43,7 @@ export function DesktopShell() {
       <SystemBar />
       <Dock />
       <Notifications />
+      <SearchOverlay />
     </div>
   );
 }

@@ -136,6 +136,11 @@ body {
   outline-offset: 1px;
 }
 
+/* fields whose container already shows focus (search, terminal prompt) */
+[data-bare]:focus-visible {
+  outline: none;
+}
+
 button {
   cursor: default;
 }

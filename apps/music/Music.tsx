@@ -17,14 +17,16 @@ type Repeat = "off" | "all" | "one";
  * so they keep playing while the window is minimised. Third-party material only ever plays
  * through its authorised embed. The waveform is the scrubber.
  */
-export default function Music({ windowId, layout }: AppProps) {
+export default function Music({ windowId, docId, layout }: AppProps) {
   const catalog = useCatalog();
   const folders = useMemo(() => MUSIC_FOLDERS.map((f) => ({ ...f, tracks: tracksIn(catalog, f.slug) })), [catalog]);
-  const firstFolder = (folders.find((f) => f.tracks.length) ?? folders[0]).slug;
+  // opened on a track (Files, Search, Terminal): start in its folder with it cued
+  const cued = docId ? folders.flatMap((f) => f.tracks).find((t) => t.slug === docId) : undefined;
+  const firstFolder = cued?.folder ?? (folders.find((f) => f.tracks.length) ?? folders[0]).slug;
   const [folder, setFolder] = useState<MusicFolder>(firstFolder);
   const list = folders.find((f) => f.slug === folder)?.tracks ?? [];
   const [queue, setQueue] = useState<Track[]>(list);
-  const [current, setCurrent] = useState<Track | null>(null);
+  const [current, setCurrent] = useState<Track | null>(cued ?? null);
   const [playing, setPlaying] = useState(false);
   const [repeat, setRepeat] = useState<Repeat>("off");
   const [volume, setVolume] = useState(0.8);

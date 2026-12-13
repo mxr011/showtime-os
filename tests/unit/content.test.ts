@@ -66,7 +66,7 @@ test("preferences parse safely and fall back to defaults", () => {
   assert.deepEqual(parsePrefs(null), DEFAULT_PREFS);
   assert.deepEqual(parsePrefs("{nope"), DEFAULT_PREFS);
   const p = parsePrefs(JSON.stringify({ booted: true, identity: "slate", wallpaper: "graphite", sound: false, volume: 0.3 }));
-  assert.deepEqual(p, { booted: true, identity: "slate", wallpaper: "graphite", sound: false, volume: 0.3 });
+  assert.deepEqual(p, { booted: true, identity: "slate", wallpaper: "graphite", sound: false, volume: 0.3, trash: [], purged: [] });
   assert.equal(parsePrefs(JSON.stringify({ identity: "windows", volume: 7 })).identity, DEFAULT_PREFS.identity);
   assert.equal(parsePrefs(JSON.stringify({ volume: 7 })).volume, DEFAULT_PREFS.volume);
 });

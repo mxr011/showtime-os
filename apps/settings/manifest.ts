@@ -9,7 +9,7 @@ export const manifest: AppManifest = {
   minSize: { w: 560, h: 400 },
   singleInstance: true,
   desktop: false,
-  dock: false,
+  dock: true,
   phase: 4,
-  load: () => import("@/ui/AppPending"),
+  load: () => import("./Settings"),
 };
