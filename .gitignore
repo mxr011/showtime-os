@@ -1,0 +1,36 @@
+# deps / build
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# env
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# tests
+test-results/
+playwright-report/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Masters never live in git (see CLAUDE.md, Media requirements)
+media-source/
+*.mov
+*.prores
+*.mxf
+*.aep
+*.prproj
+*.psd
+*.ai
+
+# local test media
+public/media/**/_test-*
