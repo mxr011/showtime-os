@@ -22,7 +22,7 @@ export type Prefs = {
   wallpaper: string;
   sound: boolean;
   volume: number; // 0..1
-  /** "taskbar": Windows-style bottom bar with Start; "classic": top system bar plus dock */
+  /** "taskbar": Windows-style bottom bar with Start (Marlon chose it, 13 Dec 2026). "classic": the earlier top bar plus dock, kept for comparison via ?layout=classic */
   layout: Layout;
   /** archive file ids in the Recycle Bin, most recent last */
   trash: string[];
@@ -30,7 +30,7 @@ export type Prefs = {
   purged: string[];
 };
 
-export const DEFAULT_PREFS: Prefs = { booted: false, identity: DEFAULT_IDENTITY, wallpaper: "", sound: true, volume: 0.7, layout: "classic", trash: [], purged: [] };
+export const DEFAULT_PREFS: Prefs = { booted: false, identity: DEFAULT_IDENTITY, wallpaper: "", sound: true, volume: 0.7, layout: "taskbar", trash: [], purged: [] };
 
 const ids = (v: unknown): string[] => (Array.isArray(v) ? [...new Set(v.filter((x): x is string => typeof x === "string"))].slice(-500) : []);
 

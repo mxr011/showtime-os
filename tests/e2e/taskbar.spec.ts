@@ -4,7 +4,7 @@ import { startDesktop, win } from "./helpers";
 test.use({ viewport: { width: 1440, height: 900 } });
 
 test("the taskbar layout: Start opens apps, search hands off, windows fill the space above the bar", async ({ page }) => {
-  await startDesktop(page, "/?layout=taskbar");
+  await startDesktop(page);
   await expect(page.locator('[data-shell="desktop"]')).toHaveAttribute("data-layout", "taskbar");
   await expect(page.getByTestId("system-bar")).toHaveCount(0);
 
@@ -40,12 +40,8 @@ test("the taskbar layout: Start opens apps, search hands off, windows fill the s
   await expect(page.getByTestId("boot")).toBeVisible();
 });
 
-test("the layout can be switched in Settings and is remembered", async ({ page }) => {
-  await startDesktop(page);
-  await page.locator('[data-dock="settings"]').click();
-  await page.locator('[data-layout-option="taskbar"]').click();
-  await expect(page.locator('[data-shell="desktop"]')).toHaveAttribute("data-layout", "taskbar");
-  await page.reload();
-  await page.keyboard.press("Space");
-  await expect(page.locator('[data-shell="desktop"]')).toHaveAttribute("data-layout", "taskbar");
+test("the earlier menu bar and dock layout is still reachable for comparison", async ({ page }) => {
+  await startDesktop(page, "/?layout=classic");
+  await expect(page.getByTestId("system-bar")).toBeVisible();
+  await expect(page.getByTestId("start-button")).toHaveCount(0);
 });

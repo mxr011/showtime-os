@@ -142,10 +142,6 @@ export const SYSTEM_OPTIONS = {
   wallpapers: WALLPAPERS.map((w) => ({ id: w.id as string, name: w.name as string })),
   identities: IDENTITY_IDS.map((id) => ({ id, name: IDENTITIES[id].name, tagline: IDENTITIES[id].tagline })),
   shortcuts: SHORTCUTS,
-  layouts: [
-    { id: "taskbar" as const, name: "Taskbar", note: "One bar along the bottom with Start, search and the clock" },
-    { id: "classic" as const, name: "Menu bar and dock", note: "Menus along the top, apps in a dock" },
-  ],
 };
 
 /** A small live preview of a wallpaper (Settings). */

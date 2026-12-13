@@ -16,7 +16,7 @@ test("first boot completes on its own in about 3.6 s", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByTestId("boot")).toBeVisible();
   await expect(page.getByTestId("boot")).toHaveCount(0, { timeout: 5000 });
-  await expect(page.getByTestId("system-bar")).toBeVisible();
+  await expect(page.getByTestId("start-button")).toBeVisible();
 });
 
 test("returning visitors get the short boot", async ({ page }) => {
@@ -39,7 +39,8 @@ test("reduced motion shows a still boot and still reaches the desktop", async ({
 
 test("restart replays the boot", async ({ page }) => {
   await startDesktop(page);
-  await page.getByRole("menuitem", { name: /menu$/ }).first().dispatchEvent("pointerdown");
+  await page.getByTestId("start-button").click();
+  await page.getByTestId("start-power").click();
   await page.getByTestId("restart").click();
   await expect(page.getByTestId("boot")).toBeVisible();
 });

@@ -9,6 +9,7 @@ import { MediaSession } from "../media/MediaSession";
 import { AppIcon } from "@/ui/AppIcon";
 import { openContextMenu } from "../menus/ContextMenu";
 import { commands } from "../commands";
+import { notify } from "../api";
 
 const DRAG_THRESHOLD = 3;
 const KEY_STEP = 16;
@@ -148,14 +149,19 @@ export const Window = memo(function Window({ id }: { id: string }) {
     }
   };
 
-  const onTitleContextMenu = (e: React.MouseEvent) => {
-    e.preventDefault();
-    openContextMenu(e.clientX, e.clientY, [
+  // the window menu: right-click the title bar or click the app icon (the old File/Window menus live here)
+  const windowMenu = (x: number, y: number, keyboard = false) =>
+    openContextMenu(x, y, [
+      ...(!app.singleInstance ? [{ label: "New Window", onSelect: () => commands.newWindow(app.id) }, { kind: "separator" as const }] : []),
       { label: "Minimise", shortcut: "Alt M", onSelect: () => commands.minimizeWindow(id) },
       { label: win.maximized ? "Restore" : "Maximise", shortcut: "Alt ↑", onSelect: () => commands.toggleMaximize(id) },
+      { label: `About ${app.name}`, onSelect: () => notify({ title: app.name, body: app.description, appId: app.id }) },
       { kind: "separator" },
       { label: "Close", shortcut: "Alt W", onSelect: () => commands.closeWindow(id) },
-    ], `${win.title} window`);
+    ], `${win.title} window`, keyboard);
+  const onTitleContextMenu = (e: React.MouseEvent) => {
+    e.preventDefault();
+    windowMenu(e.clientX, e.clientY);
   };
 
   const state = win.minimized ? "minimized" : win.maximized ? "maximized" : "normal";
@@ -188,7 +194,20 @@ export const Window = memo(function Window({ id }: { id: string }) {
         onContextMenu={onTitleContextMenu}
         data-testid="titlebar"
       >
-        <AppIcon icon={app.icon} size={16} className="shrink-0" />
+        <button
+          type="button"
+          aria-label={`${app.name} window menu`}
+          title="Window menu"
+          className="-ml-1 grid size-7 shrink-0 place-items-center rounded-control hover:bg-g5"
+          onClick={(e) => {
+            const r = e.currentTarget.getBoundingClientRect();
+            windowMenu(r.left, r.bottom + 2, e.detail === 0);
+          }}
+          onDoubleClick={() => commands.closeWindow(id)}
+          data-testid="win-menu"
+        >
+          <AppIcon icon={app.icon} size={18} />
+        </button>
         <h2
           id={titleId}
           tabIndex={0}

@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { bounds, openFromDesktop, settle, startDesktop, win } from "./helpers";
 
-const AREA = { x: 0, y: 34, w: 1440, h: 900 - 34 - 84 };
+const AREA = { x: 0, y: 0, w: 1440, h: 900 - 52 }; // everything above the taskbar
 
 test.beforeEach(async ({ page }) => startDesktop(page));
 
@@ -65,7 +65,7 @@ test("dragging a maximised window restores it under the pointer", async ({ page 
   await openFromDesktop(page, "test-pattern");
   await win(page, "test-pattern").getByTestId("win-maximize").click();
   await settle(page, "test-pattern");
-  await page.mouse.move(700, 52);
+  await page.mouse.move(700, 16);
   await page.mouse.down();
   await page.mouse.move(700, 300, { steps: 8 });
   await page.mouse.up();
@@ -167,11 +167,11 @@ test("right-click opens the desktop menu and Escape closes it", async ({ page })
   await expect(page.getByTestId("context-menu")).toHaveCount(0);
 });
 
-test("the system bar menus work and list open windows", async ({ page }) => {
+test("the window menu on the title bar icon works", async ({ page }) => {
   await openFromDesktop(page, "test-pattern");
-  await page.locator('[data-menu="window"]').dispatchEvent("pointerdown");
-  const menu = page.getByRole("menu", { name: "Window" });
-  await expect(menu).toContainText("Test Pattern");
+  await win(page, "test-pattern").getByTestId("win-menu").click();
+  const menu = page.getByTestId("context-menu");
+  await expect(menu).toContainText("New Window");
   await menu.getByRole("menuitem", { name: /Minimise/ }).click();
   await expect(win(page, "test-pattern")).toHaveAttribute("data-state", "minimized");
 });
@@ -186,7 +186,7 @@ test("a smaller screen pulls windows back inside the work area", async ({ page }
   await page.setViewportSize({ width: 900, height: 700 });
   await expect.poll(async () => (await bounds(page, "test-pattern")).x).toBeLessThanOrEqual(900 - 96);
   const a = await bounds(page, "test-pattern");
-  expect(a.y).toBeLessThanOrEqual(28 + (700 - 28 - 72) - 32);
+  expect(a.y).toBeLessThanOrEqual(700 - 52 - 32);
 });
 
 test("five windows open without errors", async ({ page }) => {

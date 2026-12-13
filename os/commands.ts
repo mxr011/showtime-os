@@ -72,6 +72,7 @@ export const SHORTCUTS = [
   { keys: "Alt + ↑", label: "Maximise or restore" },
   { keys: "Alt + D", label: "Show desktop" },
   { keys: "Alt + S  or  /", label: "Search" },
+  { keys: "Alt + X", label: "Start menu" },
   { keys: "Arrows on a title bar", label: "Move window (Shift: resize)" },
   { keys: "Esc", label: "Close menus" },
 ];
