@@ -5,7 +5,7 @@ export const manifest: AppManifest = {
   name: "Documents",
   description: "Concepts, strategies, treatments and notes.",
   icon: { glyph: "documents", tint: "#9FB4C7" },
-  defaultSize: { w: 980, h: 680 },
+  defaultSize: { w: 1160, h: 800 },
   minSize: { w: 560, h: 400 },
   singleInstance: true,
   desktop: true,

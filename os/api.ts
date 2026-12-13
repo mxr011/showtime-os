@@ -15,7 +15,7 @@ import { PREFS_KEY, SESSION_KEY, type Prefs } from "./persistence";
 import { WALLPAPERS, Wallpaper, wallpaperOrDefault } from "./desktop/Wallpaper";
 import { openSearch } from "./search/searchState";
 import { MediaSession } from "./media/MediaSession";
-import { playNotice } from "./media/sounds";
+import { playEmptyBin, playNotice, playRefuse } from "./media/sounds";
 import type { Notice } from "./store/system";
 
 export type { AppProps } from "./types";
@@ -48,7 +48,7 @@ export function useWindow(windowId: string) {
     win,
     focused,
     stackIndex,
-    close: () => wm.dispatch({ type: "close", id: windowId }),
+    close: () => commands.closeWindow(windowId),
     minimize: () => wm.dispatch({ type: "minimize", id: windowId }),
     toggleMaximize: () => wm.dispatch({ type: "toggleMaximize", id: windowId }),
     setTitle: (title: string) => wm.dispatch({ type: "setTitle", id: windowId, title }),
@@ -118,17 +118,20 @@ export function useSearchIndex(): SearchItem[] {
 export const useTrash = () => useSystem((s) => s.prefs.trash);
 export const trashFiles = (ids: string[]) => sys.dispatch({ type: "trash", ids });
 export const restoreFiles = (ids: string[]) => sys.dispatch({ type: "restore", ids });
-export const emptyTrash = () => sys.dispatch({ type: "emptyTrash" });
+export const emptyTrash = () => {
+  if (sys.getState().prefs.trash.length) playSound("empty-bin");
+  sys.dispatch({ type: "emptyTrash" });
+};
 
 export { openSearch };
 
 /* -------------------------------------------------------------- settings */
 
-export type UserPrefs = Pick<Prefs, "identity" | "wallpaper" | "sound" | "volume">;
+export type UserPrefs = Pick<Prefs, "identity" | "wallpaper" | "sound" | "volume" | "layout">;
 
 export function usePrefs(): UserPrefs & { wallpaper: string } {
   const p = useSystem((s) => s.prefs);
-  return { identity: p.identity, wallpaper: wallpaperOrDefault(p.wallpaper), sound: p.sound, volume: p.volume };
+  return { identity: p.identity, wallpaper: wallpaperOrDefault(p.wallpaper), sound: p.sound, volume: p.volume, layout: p.layout };
 }
 
 export function setPrefs(prefs: Partial<UserPrefs>) {
@@ -159,8 +162,12 @@ export function resetComputer() {
   window.location.reload();
 }
 
-/** Play the notification sound at the current volume (Settings › Sound). */
-export function previewSound() {
+/** System sounds, respecting the visitor's sound setting and volume. */
+export function playSound(name: "notice" | "empty-bin" | "refuse") {
   const p = sys.getState().prefs;
-  if (p.sound) playNotice(p.volume);
+  if (!p.sound) return;
+  ({ notice: playNotice, "empty-bin": playEmptyBin, refuse: playRefuse })[name](p.volume);
 }
+
+/** Play the notification sound at the current volume (Settings › Sound). */
+export const previewSound = () => playSound("notice");

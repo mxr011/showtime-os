@@ -81,7 +81,7 @@ test("emptying the bin keeps files hidden after a reload; Settings reset brings 
 
   await page.locator('[data-dock="settings"]').click();
   await expect(win(page, "settings")).toBeVisible();
-  await page.getByRole("button", { name: "System" }).click();
+  await page.getByRole("button", { name: "System", exact: true }).click();
   await page.getByTestId("settings-reset").click();
   await page.getByTestId("settings-reset-confirm").click();
   await expect(page.getByTestId("boot")).toBeVisible();
@@ -123,14 +123,13 @@ test("Terminal navigates, completes, recalls history and opens files", async ({ 
 
 test("Settings changes the wallpaper and sound, and they persist", async ({ page }) => {
   await startDesktop(page);
-  await page.getByRole("menuitem", { name: /menu$/ }).first().click();
-  await page.getByRole("menuitem", { name: "Settings…" }).click();
+  await page.locator('[data-dock="settings"]').click();
   await expect(win(page, "settings")).toBeVisible();
   await page.locator('[data-wallpaper-option="graphite"]').click();
   await expect(page.locator('[data-shell] > [data-wallpaper]')).toHaveAttribute("data-wallpaper", "graphite");
-  await page.getByRole("button", { name: "Sound" }).click();
+  await page.getByRole("button", { name: "Sound", exact: true }).click();
   await page.getByTestId("settings-sound-toggle").uncheck();
-  await page.getByRole("button", { name: "Keyboard" }).click();
+  await page.getByRole("button", { name: "Keyboard", exact: true }).click();
   await expect(page.getByTestId("settings-shortcuts")).toContainText("Search");
   await reboot(page);
   await expect(page.locator('[data-shell] > [data-wallpaper]')).toHaveAttribute("data-wallpaper", "graphite");

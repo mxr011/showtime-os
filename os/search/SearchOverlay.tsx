@@ -27,7 +27,9 @@ function Panel({ initial, compact }: { initial: string; compact: boolean }) {
   const listRef = useRef<HTMLUListElement>(null);
 
   useEffect(() => {
-    inputRef.current?.focus();
+    const el = inputRef.current;
+    el?.focus();
+    el?.setSelectionRange(el.value.length, el.value.length);
   }, []);
 
   useEffect(() => {

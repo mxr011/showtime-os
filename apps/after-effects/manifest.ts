@@ -5,7 +5,7 @@ export const manifest: AppManifest = {
   name: "After Effects",
   description: "Motion work in a composition viewer with a scrubbable timeline.",
   icon: { code: "Ae", tint: "#8E87D6" },
-  defaultSize: { w: 1240, h: 760 },
+  defaultSize: { w: 1460, h: 900 },
   minSize: { w: 720, h: 460 },
   singleInstance: true,
   desktop: true,

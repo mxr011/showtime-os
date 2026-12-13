@@ -107,8 +107,9 @@ function open(s: WMState, spec: OpenSpec): WMState {
   const n = s.order.length % 8;
   const w = Math.min(spec.size.w, s.area.w);
   const h = Math.min(spec.size.h, s.area.h);
-  const x = s.area.x + (s.area.w - w) / 2 + (n - 2) * CASCADE;
-  const y = s.area.y + Math.max(0, (s.area.h - h) / 2 - 2 * CASCADE) + n * CASCADE;
+  // cascade around the centre, but a new window always opens fully inside the work area
+  const x = Math.min(Math.max(s.area.x, s.area.x + (s.area.w - w) / 2 + (n - 2) * CASCADE), s.area.x + s.area.w - w);
+  const y = Math.min(s.area.y + Math.max(0, (s.area.h - h) / 2 - 2 * CASCADE) + n * CASCADE, s.area.y + s.area.h - h);
   const win: Win = {
     id,
     appId: spec.appId,

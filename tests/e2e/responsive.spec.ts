@@ -13,7 +13,7 @@ test("tablet (1024 × 768): desktop shell and windows fit the screen", async ({ 
   await openFromDesktop(page, "premiere");
   const v = (await win(page, "premiere").getAttribute("data-bounds"))!.split(",").map(Number);
   expect(v[0] + v[2]).toBeLessThanOrEqual(1024);
-  expect(v[3]).toBeLessThanOrEqual(768 - 28 - 72);
+  expect(v[3]).toBeLessThanOrEqual(768 - 52);
 });
 
 test.describe("phone (390 × 844)", () => {

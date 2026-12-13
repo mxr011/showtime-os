@@ -5,7 +5,7 @@ export const manifest: AppManifest = {
   name: "Photoshop",
   description: "Stills and key visuals on a zoomable canvas with layers.",
   icon: { code: "Ps", tint: "#5FA2D9" },
-  defaultSize: { w: 1180, h: 740 },
+  defaultSize: { w: 1390, h: 870 },
   minSize: { w: 680, h: 440 },
   singleInstance: true,
   desktop: true,

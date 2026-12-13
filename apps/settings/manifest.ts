@@ -5,7 +5,7 @@ export const manifest: AppManifest = {
   name: "Settings",
   description: "Wallpaper, sound and display preferences.",
   icon: { glyph: "settings", tint: "#A9A9AE" },
-  defaultSize: { w: 760, h: 540 },
+  defaultSize: { w: 900, h: 640 },
   minSize: { w: 560, h: 400 },
   singleInstance: true,
   desktop: false,

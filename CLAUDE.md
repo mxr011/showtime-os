@@ -50,7 +50,8 @@ content (lib/content, content/)  ←  apps (apps/*)  ←  os (os/*)
 - Pointer Events + pointer capture; during drag/resize the element's style is written directly, committed to the store on release. **No React render per pointer move.**
 - Stacking = `order` array (bottom→top); DOM order is stable (by creation) so focus never remounts a window.
 - Minimised windows stay mounted (`inert`, hidden) so app state survives; their foreground media is paused via `MediaSession.pauseWithin`. Music registers as background.
-- Maximised = the work area between system bar (28px) and dock (72px). Bounds clamp on every viewport change.
+- Default layout = Windows-style taskbar (`os/taskbar/`, 52px at the bottom; Start menu, Alt+X). Window menu = title-bar icon (`win-menu`) or right-click on the title bar. The classic system bar + dock remains behind `?layout=classic`.
+- Maximised = the work area above the taskbar (or between system bar 34px and dock 84px in classic). Bounds clamp on every viewport change.
 - Shortcuts use `e.code`: Alt+` / Alt+Shift+` cycle, Alt+W close, Alt+M minimise, Alt+↑ maximise, Alt+D show desktop, Alt+S or `/` search. Single-instance apps reuse their window and remount on a new `docId`. Title bar: arrows move, Shift+arrows resize, Enter maximises. Esc closes menus.
 - `data-window-id`, `data-state`, `data-bounds`, `data-focused` exist for tests; `window.__os` exposes the stores read-only.
 

@@ -41,14 +41,15 @@
   --font-sans: var(--font-archivo), "Helvetica Neue", Arial, sans-serif;
   --font-mono: var(--font-jetbrains), ui-monospace, "SFMono-Regular", Menlo, monospace;
 
-  /* UI type scale (px-precise, like desktop software) */
-  --text-2xs: 0.625rem;   /* 10 */
-  --text-xs: 0.6875rem;   /* 11 */
-  --text-ui: 0.75rem;     /* 12: default UI */
-  --text-sm: 0.8125rem;   /* 13 */
-  --text-base: 0.875rem;  /* 14 */
-  --text-lg: 1.0625rem;   /* 17 */
-  --text-xl: 1.5rem;      /* 24 */
+  /* UI type scale. The root is 18px (html, below), so rem spacing is 1.125x the browser default
+     and type is about 1.35x the original desktop-software scale (Marlon, 13 Dec: "too small"). */
+  --text-2xs: 0.75rem;    /* 13.5: metadata, labels */
+  --text-xs: 0.8125rem;   /* 14.6: secondary UI */
+  --text-ui: 0.875rem;    /* 15.75: default UI */
+  --text-sm: 0.9375rem;   /* 16.9 */
+  --text-base: 1rem;      /* 18 */
+  --text-lg: 1.1875rem;   /* 21 */
+  --text-xl: 1.625rem;    /* 29 */
 
   --radius-input: 2px;
   --radius-control: 4px;
@@ -98,6 +99,10 @@
 }
 
 /* ------------------------------------------------------------------ base */
+
+html {
+  font-size: 18px; /* rem base for the whole OS: type and spacing scale together */
+}
 
 html,
 body {
@@ -206,6 +211,20 @@ button {
   translate: 0 48px;
   visibility: hidden;
   pointer-events: none;
+}
+
+@keyframes start-in {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+  }
+}
+
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    translate: 0 -3px;
+  }
 }
 
 @keyframes win-in {

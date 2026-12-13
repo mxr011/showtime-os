@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
-import { openApp, trashFiles, useArchive, useCatalog, useSearchIndex, useSystemInfo, useWindow, type AppProps } from "@/os/api";
+import { openApp, playSound, trashFiles, useArchive, useCatalog, useSearchIndex, useSystemInfo, useWindow, type AppProps } from "@/os/api";
 import { complete, displayPath, run, type Line, type ShellContext } from "@/lib/terminal/shell";
 import { useFocusOnMount } from "@/ui/editor/useSize";
 
@@ -77,6 +77,7 @@ export default function Terminal({ windowId, layout }: AppProps) {
     if (r.action?.type === "clear") return setEntries([]);
     if (r.action?.type === "exit") return close();
     push({ prompt, cmd: line, lines: r.out });
+    if (r.out.some((l) => l.tone === "error")) playSound("refuse");
     setCwd(r.cwd);
     if (r.action?.type === "open") openApp(r.action.appId, { docId: r.action.docId });
     if (r.action?.type === "trash") trashFiles(r.action.ids);
@@ -121,7 +122,7 @@ export default function Terminal({ windowId, layout }: AppProps) {
   return (
     <div
       ref={rootRef}
-      className="flex h-full min-h-0 flex-col bg-[#0c0c0d] font-mono text-[12.5px] leading-[1.55] text-fg"
+      className="flex h-full min-h-0 flex-col bg-[#0c0c0d] font-mono text-[0.9375rem] leading-[1.55] text-fg"
       onMouseUp={() => !window.getSelection()?.toString() && inputRef.current?.focus()}
       data-testid="terminal"
       data-cwd={cwd}

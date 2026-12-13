@@ -5,7 +5,7 @@ export const manifest: AppManifest = {
   name: "Terminal",
   description: "A command line for the curious.",
   icon: { glyph: "terminal", tint: "#A9A9AE" },
-  defaultSize: { w: 760, h: 480 },
+  defaultSize: { w: 900, h: 570 },
   minSize: { w: 420, h: 280 },
   singleInstance: false,
   desktop: true,

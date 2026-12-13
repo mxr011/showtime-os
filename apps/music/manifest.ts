@@ -5,7 +5,7 @@ export const manifest: AppManifest = {
   name: "Music",
   description: "Original productions, edits and sets, playing in the background.",
   icon: { glyph: "music", tint: "#C98F9F" },
-  defaultSize: { w: 860, h: 560 },
+  defaultSize: { w: 1010, h: 660 },
   minSize: { w: 380, h: 420 },
   singleInstance: true,
   desktop: true,
