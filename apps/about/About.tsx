@@ -82,8 +82,23 @@ export default function About({ layout }: AppProps) {
         )}
         {tab === "profile" && (
           <>
-            <h2 className="text-xl text-fg">{profile.name}</h2>
-            {profile.location && <p className="mt-0.5 text-xs text-muted">{profile.location}</p>}
+            <div className="flex items-end gap-4">
+              {profile.portrait && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={profile.portrait.src}
+                  alt={profile.portrait.alt}
+                  width={profile.portrait.width}
+                  height={profile.portrait.height}
+                  className="h-40 w-auto shrink-0 rounded-[4px] bg-g3 object-cover max-md:h-28"
+                  data-testid="about-portrait"
+                />
+              )}
+              <div>
+                <h2 className="text-xl text-fg">{profile.name}</h2>
+                {profile.location && <p className="mt-0.5 text-xs text-muted">{profile.location}</p>}
+              </div>
+            </div>
             <div className="mt-4 space-y-3 text-sm leading-relaxed text-fg/90">
               {profile.background.map((p, i) => (
                 <p key={i}>{p}</p>
@@ -104,6 +119,20 @@ export default function About({ layout }: AppProps) {
                     </li>
                   ))}
                 </ul>
+              </>
+            )}
+            {!!profile.photos?.length && (
+              <>
+                <h3 className="meta mt-6 text-2xs text-faint">Photos</h3>
+                <ul className="mt-2 grid grid-cols-[repeat(auto-fill,minmax(6.5rem,1fr))] gap-2" data-testid="about-photos">
+                  {profile.photos.map((m) => (
+                    <li key={m.src}>
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={m.src} alt={m.alt} width={m.width} height={m.height} loading="lazy" className="aspect-[2/3] h-auto w-full rounded-[4px] bg-g3 object-cover" />
+                    </li>
+                  ))}
+                </ul>
+                {profile.photoCredit && <p className="mt-2 text-2xs text-faint">Photos: {profile.photoCredit}</p>}
               </>
             )}
           </>

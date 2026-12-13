@@ -81,3 +81,15 @@ test.describe("phone (390 × 844)", () => {
     }
   });
 });
+
+test("About shows the portrait and photos; Music credits a refix's original artist", async ({ page }) => {
+  await startDesktop(page);
+  await openFromDesktop(page, "about");
+  await page.getByRole("button", { name: "Profile" }).click();
+  await expect(page.getByTestId("about-portrait")).toBeVisible();
+  await expect.poll(() => page.getByTestId("about-portrait").evaluate((i: HTMLImageElement) => i.naturalWidth)).toBeGreaterThan(0);
+  await expect(page.getByTestId("about-photos").locator("img")).toHaveCount(6);
+  await openFromDesktop(page, "music");
+  await page.getByRole("button", { name: /Remixes/ }).click();
+  await expect(page.getByTestId("track-mxr-stay-soul-refix")).toContainText("original by Rihanna");
+});

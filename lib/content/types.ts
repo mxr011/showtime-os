@@ -162,11 +162,20 @@ export type Track = Base & {
   category: "Original Productions" | "Remixes" | "DJ Edits" | "DJ Mixes" | "Experiments";
   year?: number;
   artwork: ImageMedia;
-  /** "owned": self-hosted audio. "embed": third-party material via an authorised player only. */
-  rights: "owned" | "embed";
-  audio?: AudioMedia;       // required when rights = "owned"
+  /**
+   * "owned": Marlon's own production, self-hosted.
+   * "refix": Marlon's rework of someone else's song, self-hosted by his decision (13 Dec 2026); `original` credits the source.
+   * "embed": other third-party material, via an authorised player only.
+   */
+  rights: "owned" | "refix" | "embed";
+  /** the song a refix is built on */
+  original?: { title: string; artist: string };
+  audio?: AudioMedia;       // required when rights = "owned" | "refix"
   embed?: EmbedMedia;       // required when rights = "embed"
 };
+
+/** True when the track's audio is served from this site. */
+export const isSelfHosted = (t: Pick<Track, "rights">) => t.rights !== "embed";
 
 export type Profile = {
   name: string;
@@ -179,6 +188,12 @@ export type Profile = {
   email?: string;
   links: { label: string; url: string }[];
   availability?: string;
+  /** main photo of Marlon (About) */
+  portrait?: ImageMedia;
+  /** more photos from the same shoot */
+  photos?: ImageMedia[];
+  /** photographer credit, shown under the photos when known */
+  photoCredit?: string;
   sample?: boolean;
 };
 

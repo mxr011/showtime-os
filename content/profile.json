@@ -32,5 +32,56 @@
       "url": "https://marlon-mosadi.vercel.app"
     }
   ],
-  "availability": "Available now for new projects and roles"
+  "availability": "Available now for new projects and roles",
+  "portrait": {
+    "type": "image",
+    "src": "/media/profile/portrait.jpg",
+    "alt": "Marlon Mosadi, arms crossed, in a cream T-shirt against a grey studio backdrop",
+    "width": 1200,
+    "height": 1800
+  },
+  "photos": [
+    {
+      "type": "image",
+      "src": "/media/profile/whs02889.jpg",
+      "alt": "Marlon in red-tinted sunglasses, hands in pockets, studio portrait",
+      "width": 800,
+      "height": 1200
+    },
+    {
+      "type": "image",
+      "src": "/media/profile/whs02891.jpg",
+      "alt": "Marlon in sunglasses with arms crossed, studio portrait",
+      "width": 800,
+      "height": 1200
+    },
+    {
+      "type": "image",
+      "src": "/media/profile/whs02896.jpg",
+      "alt": "Marlon with hands clasped, looking into the camera, studio portrait",
+      "width": 800,
+      "height": 1200
+    },
+    {
+      "type": "image",
+      "src": "/media/profile/whs02906.jpg",
+      "alt": "Marlon with arms crossed, head turned slightly, studio portrait",
+      "width": 800,
+      "height": 1200
+    },
+    {
+      "type": "image",
+      "src": "/media/profile/whs02912.jpg",
+      "alt": "Marlon with hands behind his back, studio portrait",
+      "width": 800,
+      "height": 1200
+    },
+    {
+      "type": "image",
+      "src": "/media/profile/whs02914.jpg",
+      "alt": "Marlon saluting with two fingers, hand in pocket, studio portrait",
+      "width": 800,
+      "height": 1200
+    }
+  ]
 }

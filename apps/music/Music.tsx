@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type PointerEvent as RPointerEvent } from "react";
 import { useCatalog, useMediaElement, useWindow, type AppProps } from "@/os/api";
 import { tracksIn } from "@/lib/content/queries";
-import { MUSIC_FOLDERS, type MusicFolder, type Track } from "@/lib/content/types";
+import { isSelfHosted, MUSIC_FOLDERS, type MusicFolder, type Track } from "@/lib/content/types";
 import { shortDuration } from "@/lib/edit/sequence";
 import { Icon } from "@/ui/editor/icons";
 import { ToolButton } from "@/ui/editor/Panel";
@@ -46,14 +46,14 @@ export default function Music({ windowId, layout }: AppProps) {
   const play = useCallback((t: Track, q: Track[]) => {
     setQueue(q);
     setCurrent(t);
-    setPlaying(t.rights === "owned");
+    setPlaying(isSelfHosted(t));
   }, []);
 
   // load + play when the track changes
   useEffect(() => {
     const a = audioRef.current;
     if (!a) return;
-    if (!current || current.rights !== "owned" || !current.audio) {
+    if (!current || !isSelfHosted(current) || !current.audio) {
       a.pause();
       a.removeAttribute("src");
       a.load();
@@ -76,9 +76,9 @@ export default function Music({ windowId, layout }: AppProps) {
 
   const toggle = () => {
     const a = audioRef.current;
-    if (!a || !current || current.rights !== "owned") {
+    if (!a || !current || !isSelfHosted(current)) {
       if (!current) {
-        const first = list.find((t) => t.rights === "owned") ?? list[0];
+        const first = list.find((t) => isSelfHosted(t)) ?? list[0];
         if (first) play(first, list);
       }
       return;
@@ -200,6 +200,7 @@ export default function Music({ windowId, layout }: AppProps) {
                     <span className="flex min-w-0 items-center gap-2">
                       <span className="truncate text-fg">{t.title}</span>
                       <span className="truncate text-faint">{t.artist}</span>
+                      {t.original && <span className="truncate text-faint max-md:hidden">· original by {t.original.artist}</span>}
                       {t.sample && <SampleBadge />}
                       {t.rights === "embed" && <span className="meta text-2xs text-faint">Embed</span>}
                     </span>

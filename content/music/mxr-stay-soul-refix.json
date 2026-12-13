@@ -1,0 +1,25 @@
+{
+  "slug": "mxr-stay-soul-refix",
+  "title": "Stay (MXR Soul ReFix)",
+  "artist": "MXR",
+  "folder": "remixes",
+  "category": "Remixes",
+  "artwork": {
+    "type": "image",
+    "src": "/media/audio/mxr-stay-soul-refix.jpg",
+    "alt": "Stay (MXR Soul ReFix) cover artwork",
+    "width": 1000,
+    "height": 1000
+  },
+  "rights": "refix",
+  "original": {
+    "title": "Stay",
+    "artist": "Rihanna"
+  },
+  "audio": {
+    "type": "audio",
+    "src": "/media/audio/mxr-stay-soul-refix.m4a",
+    "duration": 543.962,
+    "peaks": "/media/audio/mxr-stay-soul-refix.peaks.json"
+  }
+}
