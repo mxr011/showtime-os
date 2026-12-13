@@ -12,5 +12,5 @@ export const manifest: AppManifest = {
   dock: true,
   phase: 2,
   simulates: "Adobe Photoshop",
-  load: () => import("@/ui/AppPending"),
+  load: () => import("./Photoshop"),
 };

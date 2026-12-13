@@ -45,7 +45,9 @@
     "alt": "Tanqueray It's Showtime spot",
     "width": 1280,
     "height": 720,
-    "mode": "loop"
+    "mode": "loop",
+    "duration": 10.56,
+    "hasAudio": false
   },
   "media": [
     {
@@ -55,7 +57,10 @@
       "alt": "Tanqueray It's Showtime, 16:9",
       "width": 1920,
       "height": 1080,
-      "mode": "film"
+      "mode": "film",
+      "duration": 10.56,
+      "hasAudio": true,
+      "peaks": "/media/work/tanqueray-its-showtime/showtime-16x9.peaks.json"
     },
     {
       "type": "video",
@@ -65,7 +70,10 @@
       "width": 1024,
       "height": 1280,
       "mode": "film",
-      "caption": "4:5"
+      "caption": "4:5",
+      "duration": 10.56,
+      "hasAudio": true,
+      "peaks": "/media/work/tanqueray-its-showtime/showtime-4x5.peaks.json"
     },
     {
       "type": "video",
@@ -75,7 +83,10 @@
       "width": 1080,
       "height": 1080,
       "mode": "film",
-      "caption": "1:1"
+      "caption": "1:1",
+      "duration": 10.56,
+      "hasAudio": true,
+      "peaks": "/media/work/tanqueray-its-showtime/showtime-1x1.peaks.json"
     },
     {
       "type": "video",
@@ -85,7 +96,10 @@
       "width": 720,
       "height": 1280,
       "mode": "film",
-      "caption": "9:16"
+      "caption": "9:16",
+      "duration": 10.602,
+      "hasAudio": true,
+      "peaks": "/media/work/tanqueray-its-showtime/showtime-9x16.peaks.json"
     }
   ],
   "source": {

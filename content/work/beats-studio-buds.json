@@ -42,7 +42,9 @@
     "alt": "Beats Studio Buds animation",
     "width": 1280,
     "height": 720,
-    "mode": "loop"
+    "mode": "loop",
+    "duration": 9,
+    "hasAudio": false
   },
   "media": [
     {
@@ -52,7 +54,10 @@
       "alt": "Beats Studio Buds product spot",
       "width": 1280,
       "height": 720,
-      "mode": "film"
+      "mode": "film",
+      "duration": 15.082,
+      "hasAudio": true,
+      "peaks": "/media/work/beats-studio-buds/film.peaks.json"
     },
     {
       "type": "image",

@@ -1,0 +1,31 @@
+/** Original 16px line icons for editor tools and transport. Not Adobe artwork. */
+const P = { width: 16, height: 16, viewBox: "0 0 16 16", fill: "none", stroke: "currentColor", strokeWidth: 1.25, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };
+
+export const Icon = {
+  play: () => (<svg {...P}><path d="M5 3.5v9l7-4.5z" fill="currentColor" stroke="none" /></svg>),
+  pause: () => (<svg {...P}><path d="M5.5 3.5v9M10.5 3.5v9" strokeWidth={2} /></svg>),
+  stepBack: () => (<svg {...P}><path d="M4 4v8M12 4 6.5 8 12 12z" /></svg>),
+  stepFwd: () => (<svg {...P}><path d="M12 4v8M4 4l5.5 4L4 12z" /></svg>),
+  toStart: () => (<svg {...P}><path d="M3.5 4v8M8 4 4.5 8 8 12M12.5 4 9 8l3.5 4" /></svg>),
+  toEnd: () => (<svg {...P}><path d="M12.5 4v8M8 4l3.5 4L8 12M3.5 4 7 8l-3.5 4" /></svg>),
+  select: () => (<svg {...P}><path d="M4 2.5 12 9l-3.6.4L10.5 13.5l-1.4.6-2-4.1L4 12.5z" /></svg>),
+  hand: () => (<svg {...P}><path d="M5.5 8.5V4a1 1 0 0 1 2 0v3.5M7.5 7V3a1 1 0 0 1 2 0v4M9.5 7V4a1 1 0 0 1 2 0v5c0 2.8-1.7 4.5-4 4.5-1.7 0-2.7-.8-3.6-2.2L2.6 9a1 1 0 0 1 1.7-1z" /></svg>),
+  zoom: () => (<svg {...P}><circle cx="7" cy="7" r="4" /><path d="m10 10 3.5 3.5M5.5 7h3M7 5.5v3" /></svg>),
+  razor: () => (<svg {...P}><path d="M8 2v12M5 4.5h6l-1 2H6z" /></svg>),
+  type: () => (<svg {...P}><path d="M3.5 4V3h9v1M8 3v10M6.5 13h3" /></svg>),
+  marquee: () => (<svg {...P} strokeDasharray="2 1.6"><rect x="2.5" y="3.5" width="11" height="9" /></svg>),
+  brush: () => (<svg {...P}><path d="M13.5 2.5 7 9M7 9c-1.5-.5-3 .5-3 2.2 0 1 -.6 1.8-1.5 2.3 2.8.4 5.3-.4 5.3-3.2z" /></svg>),
+  eyedropper: () => (<svg {...P}><path d="m9.5 4.5 2 2M10.8 2.7a1.4 1.4 0 0 1 2 2L11.5 6l-2-2zM9.5 4.5 3.8 10.2 3 13l2.8-.8L11.5 6.5" /></svg>),
+  pen: () => (<svg {...P}><path d="M8 2.5 12 9l-4 4.5L4 9zM8 2.5V8" /><circle cx="8" cy="8.8" r=".9" /></svg>),
+  eye: () => (<svg {...P}><path d="M1.8 8S4 4 8 4s6.2 4 6.2 4S12 12 8 12 1.8 8 1.8 8z" /><circle cx="8" cy="8" r="1.8" /></svg>),
+  speaker: () => (<svg {...P}><path d="M3 6.5h2.2L8.5 4v8L5.2 9.5H3zM10.8 6a3 3 0 0 1 0 4" /></svg>),
+  lock: () => (<svg {...P}><rect x="4" y="7.5" width="8" height="5.5" rx="1" /><path d="M5.8 7.5V6a2.2 2.2 0 0 1 4.4 0v1.5" /></svg>),
+  folder: () => (<svg {...P}><path d="M2 4.5h4l1.2 1.3H14v6.7H2z" /></svg>),
+  sequence: () => (<svg {...P}><rect x="2" y="4" width="12" height="8" rx="1" /><path d="M2 8h12M6 4v8" /></svg>),
+  film: () => (<svg {...P}><rect x="2.5" y="3" width="11" height="10" rx="1" /><path d="M5 3v10M11 3v10M2.5 6H5M2.5 10H5M11 6h2.5M11 10h2.5" /></svg>),
+  image: () => (<svg {...P}><rect x="2.5" y="3" width="11" height="10" rx="1" /><path d="m3 11.5 3.2-3.2 2.3 2.2 1.6-1.5 2.4 2.5" /><circle cx="10.5" cy="6" r="1" /></svg>),
+  link: () => (<svg {...P}><path d="M6.8 9.2 9.2 6.8M7.5 4.8l1-1a2.5 2.5 0 0 1 3.6 3.6l-1 1M8.5 11.2l-1 1a2.5 2.5 0 0 1-3.6-3.6l1-1" /></svg>),
+  comp: () => (<svg {...P}><rect x="2" y="3" width="12" height="10" rx="1" /><path d="M5 6h6M5 8h6M5 10h4" /></svg>),
+  diamond: () => (<svg {...P}><path d="M8 3.5 12.5 8 8 12.5 3.5 8z" fill="currentColor" stroke="none" /></svg>),
+  fit: () => (<svg {...P}><path d="M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10" /></svg>),
+};

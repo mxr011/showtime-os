@@ -45,7 +45,9 @@
     "alt": "VodaPay Valentine’s Day animations side by side",
     "width": 1920,
     "height": 1080,
-    "mode": "loop"
+    "mode": "loop",
+    "duration": 10,
+    "hasAudio": false
   },
   "media": [
     {
@@ -56,7 +58,9 @@
       "alt": "VodaPay Valentine’s Day animations side by side",
       "width": 1920,
       "height": 1080,
-      "mode": "loop"
+      "mode": "loop",
+      "duration": 10,
+      "hasAudio": false
     },
     {
       "type": "video",
@@ -66,7 +70,10 @@
       "width": 720,
       "height": 1280,
       "mode": "film",
-      "caption": "1GB for R1"
+      "caption": "1GB for R1",
+      "duration": 13.056,
+      "hasAudio": true,
+      "peaks": "/media/work/vodapay-valentines-day/1gb-for-r1.peaks.json"
     },
     {
       "type": "video",
@@ -76,7 +83,10 @@
       "width": 720,
       "height": 1280,
       "mode": "film",
-      "caption": "Achiever tutorial"
+      "caption": "Achiever tutorial",
+      "duration": 27.05,
+      "hasAudio": true,
+      "peaks": "/media/work/vodapay-valentines-day/achiever-tutorial.peaks.json"
     },
     {
       "type": "video",
@@ -86,7 +96,10 @@
       "width": 720,
       "height": 1280,
       "mode": "film",
-      "caption": "Exclusive tutorial"
+      "caption": "Exclusive tutorial",
+      "duration": 32.042,
+      "hasAudio": true,
+      "peaks": "/media/work/vodapay-valentines-day/exclusive-tutorial.peaks.json"
     }
   ],
   "source": {

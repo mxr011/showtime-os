@@ -47,7 +47,9 @@
     "alt": "Excerpt from the Vodacom Brand Manifesto",
     "width": 1280,
     "height": 720,
-    "mode": "loop"
+    "mode": "loop",
+    "duration": 8,
+    "hasAudio": false
   },
   "media": [
     {
@@ -57,7 +59,10 @@
       "alt": "Vodacom Brand Manifesto film",
       "width": 1280,
       "height": 720,
-      "mode": "film"
+      "mode": "film",
+      "duration": 97.536,
+      "hasAudio": true,
+      "peaks": "/media/work/vodacom-brand-manifesto/manifesto.peaks.json"
     },
     {
       "type": "image",

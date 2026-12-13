@@ -45,7 +45,9 @@
     "alt": "KFC All Stars Roulette animation",
     "width": 1920,
     "height": 1080,
-    "mode": "loop"
+    "mode": "loop",
+    "duration": 10,
+    "hasAudio": false
   },
   "media": [
     {
@@ -55,7 +57,10 @@
       "alt": "KFC All Stars Roulette, 9:16",
       "width": 720,
       "height": 1280,
-      "mode": "film"
+      "mode": "film",
+      "duration": 10.048,
+      "hasAudio": true,
+      "peaks": "/media/work/kfc-all-stars-roulette/roulette.peaks.json"
     }
   ],
   "source": {

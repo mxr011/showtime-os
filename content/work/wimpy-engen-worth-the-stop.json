@@ -45,7 +45,9 @@
     "alt": "Wimpy × Engen Worth the Stop teaser",
     "width": 1280,
     "height": 720,
-    "mode": "loop"
+    "mode": "loop",
+    "duration": 10,
+    "hasAudio": false
   },
   "media": [
     {
@@ -55,7 +57,10 @@
       "alt": "Wimpy × Engen rewards teaser, 16:9",
       "width": 1920,
       "height": 1080,
-      "mode": "film"
+      "mode": "film",
+      "duration": 15.04,
+      "hasAudio": true,
+      "peaks": "/media/work/wimpy-engen-worth-the-stop/rewards-16x9.peaks.json"
     },
     {
       "type": "video",
@@ -65,7 +70,10 @@
       "width": 1920,
       "height": 1080,
       "mode": "film",
-      "caption": "Broadcast squeezeback"
+      "caption": "Broadcast squeezeback",
+      "duration": 12.08,
+      "hasAudio": true,
+      "peaks": "/media/work/wimpy-engen-worth-the-stop/squeezeback.peaks.json"
     },
     {
       "type": "video",
@@ -75,7 +83,10 @@
       "width": 1080,
       "height": 1080,
       "mode": "film",
-      "caption": "Generic, 1:1"
+      "caption": "Generic, 1:1",
+      "duration": 7.04,
+      "hasAudio": true,
+      "peaks": "/media/work/wimpy-engen-worth-the-stop/generic-1x1.peaks.json"
     },
     {
       "type": "video",
@@ -85,7 +96,10 @@
       "width": 720,
       "height": 1280,
       "mode": "film",
-      "caption": "Generic, 9:16"
+      "caption": "Generic, 9:16",
+      "duration": 7.04,
+      "hasAudio": true,
+      "peaks": "/media/work/wimpy-engen-worth-the-stop/generic-9x16.peaks.json"
     },
     {
       "type": "video",
@@ -95,7 +109,10 @@
       "width": 1920,
       "height": 1080,
       "mode": "film",
-      "caption": "Generic, 16:9"
+      "caption": "Generic, 16:9",
+      "duration": 7.04,
+      "hasAudio": true,
+      "peaks": "/media/work/wimpy-engen-worth-the-stop/generic-16x9.peaks.json"
     }
   ],
   "source": {

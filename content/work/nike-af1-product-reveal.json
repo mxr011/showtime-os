@@ -45,7 +45,9 @@
     "alt": "Nike AF-1 product reveal animation",
     "width": 1280,
     "height": 720,
-    "mode": "loop"
+    "mode": "loop",
+    "duration": 8,
+    "hasAudio": false
   },
   "media": [
     {
@@ -55,7 +57,10 @@
       "alt": "Nike AF-1 product reveal",
       "width": 1920,
       "height": 1080,
-      "mode": "film"
+      "mode": "film",
+      "duration": 30,
+      "hasAudio": true,
+      "peaks": "/media/work/nike-af1-product-reveal/film.peaks.json"
     },
     {
       "type": "image",
