@@ -1,0 +1,318 @@
+@import "tailwindcss";
+
+/* =============================================================================
+   OS DESIGN TOKENS
+   Graphite workstation foundation (fixed) + identity layer (open: Kelvin / Slate / Umbra).
+   Identity tokens are CSS variables set per [data-identity] on <html>; Tailwind reads
+   them through @theme inline, so `bg-accent` follows the active identity.
+   ========================================================================== */
+
+@theme inline {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-black: #000;
+  --color-white: #fff;
+
+  /* graphite ramp: desktop → chrome → panel → inset → raised */
+  --color-g0: #0b0b0c;
+  --color-g1: #111113;
+  --color-g2: #151517;
+  --color-g3: #1c1c1f;
+  --color-g4: #232327;
+  --color-g5: #2c2c31;
+  --color-g6: #3a3a40;
+
+  /* text: fg 15:1, muted 6.5:1, faint 3.9:1 on g3 (faint = disabled/decoration only) */
+  --color-fg: #e9e7e2;
+  --color-muted: #a1a1a6;
+  --color-faint: #76767c;
+
+  /* hairlines */
+  --color-line: rgb(255 255 255 / 0.07);
+  --color-line-strong: rgb(255 255 255 / 0.13);
+
+  /* identity accent */
+  --color-accent: var(--os-accent);
+  --color-accent-fg: var(--os-accent-fg);
+  --color-select: var(--os-select);
+  --color-sample: #f0c419;
+
+  --font-sans: var(--font-archivo), "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* UI type scale (px-precise, like desktop software) */
+  --text-2xs: 0.625rem;   /* 10 */
+  --text-xs: 0.6875rem;   /* 11 */
+  --text-ui: 0.75rem;     /* 12: default UI */
+  --text-sm: 0.8125rem;   /* 13 */
+  --text-base: 0.875rem;  /* 14 */
+  --text-lg: 1.0625rem;   /* 17 */
+  --text-xl: 1.5rem;      /* 24 */
+
+  --radius-input: 2px;
+  --radius-control: 4px;
+  --radius-window: 6px;
+
+  --shadow-window: 0 1px 2px rgb(0 0 0 / 0.5), 0 12px 32px -8px rgb(0 0 0 / 0.55), 0 0 0 1px rgb(255 255 255 / 0.06);
+  --shadow-window-focus: 0 1px 2px rgb(0 0 0 / 0.6), 0 24px 64px -12px rgb(0 0 0 / 0.75), 0 0 0 1px rgb(255 255 255 / 0.1);
+  --shadow-menu: 0 8px 24px -4px rgb(0 0 0 / 0.6), 0 0 0 1px rgb(255 255 255 / 0.08);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --breakpoint-md: 48rem; /* below: MobileShell */
+}
+
+/* ------------------------------------------------------------ identities */
+
+:root,
+[data-identity="kelvin"] {
+  --os-accent: #e3a25d;        /* tungsten amber */
+  --os-accent-fg: #1a1208;
+  --os-select: rgb(233 231 226 / 0.14);
+  --os-boot-a: #e3a25d;
+  --os-boot-b: #f4f1ea;
+  --os-icon-radius: 2px;
+  --os-icon-ratio: 1;
+}
+
+[data-identity="slate"] {
+  --os-accent: #ff5a47;        /* tally red */
+  --os-accent-fg: #1a0907;
+  --os-select: rgb(233 231 226 / 0.12);
+  --os-boot-a: #ff5a47;
+  --os-boot-b: #e9e7e2;
+  --os-icon-radius: 1px;
+  --os-icon-ratio: 1.3333;
+}
+
+[data-identity="umbra"] {
+  --os-accent: #bfd2ff;        /* moonlight */
+  --os-accent-fg: #0c1220;
+  --os-select: rgb(191 210 255 / 0.12);
+  --os-boot-a: #bfd2ff;
+  --os-boot-b: #ffffff;
+  --os-icon-radius: 3px;
+  --os-icon-ratio: 1;
+}
+
+/* ------------------------------------------------------------------ base */
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: var(--color-g0);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  font-size: var(--text-ui);
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+/* text people may want to copy stays selectable */
+.selectable {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+::selection {
+  background: var(--os-accent);
+  color: var(--os-accent-fg);
+}
+
+:focus-visible {
+  outline: 1.5px solid var(--os-accent);
+  outline-offset: 1px;
+}
+
+button {
+  cursor: default;
+}
+
+.sr-only-focusable:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* mono metadata */
+.meta {
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------------------------------------------------------------- windows */
+
+.os-window {
+  position: absolute;
+  left: 0;
+  top: 0;
+  will-change: transform;
+  box-shadow: var(--shadow-window);
+  border-radius: var(--radius-window);
+  contain: layout paint;
+}
+
+.os-window[data-focused="true"] {
+  box-shadow: var(--shadow-window-focus);
+}
+
+.os-window[data-maximized="true"] {
+  border-radius: 0;
+}
+
+.os-window[data-anim="true"] {
+  transition: transform 200ms var(--ease-out), width 200ms var(--ease-out), height 200ms var(--ease-out);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .os-window {
+    animation: win-in 170ms var(--ease-out);
+    transition: opacity 180ms var(--ease-out), scale 180ms var(--ease-out), translate 220ms var(--ease-out), visibility 0s;
+  }
+  .os-window[data-minimized="true"] {
+    transition: opacity 180ms var(--ease-in-out), scale 220ms var(--ease-in-out), translate 220ms var(--ease-in-out), visibility 0s 220ms;
+  }
+}
+
+.os-window[data-minimized="true"] {
+  opacity: 0;
+  scale: 0.9;
+  translate: 0 48px;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@keyframes win-in {
+  from {
+    opacity: 0;
+    scale: 0.985;
+  }
+}
+
+/* resize handles */
+.rz {
+  position: absolute;
+  z-index: 2;
+  touch-action: none;
+}
+.rz-n, .rz-s { left: 10px; right: 10px; height: 5px; cursor: ns-resize; }
+.rz-e, .rz-w { top: 10px; bottom: 10px; width: 5px; cursor: ew-resize; }
+.rz-n { top: 0; } .rz-s { bottom: 0; } .rz-e { right: 0; } .rz-w { left: 0; }
+.rz-ne, .rz-nw, .rz-se, .rz-sw { width: 10px; height: 10px; }
+.rz-ne { top: 0; right: 0; cursor: nesw-resize; }
+.rz-sw { bottom: 0; left: 0; cursor: nesw-resize; }
+.rz-nw { top: 0; left: 0; cursor: nwse-resize; }
+.rz-se { bottom: 0; right: 0; cursor: nwse-resize; }
+
+/* ------------------------------------------------------------------ icons */
+
+.app-icon {
+  --tint: #a9a9ae;
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: var(--os-icon-ratio);
+  border-radius: var(--os-icon-radius);
+  background: linear-gradient(180deg, #2e2e33 0%, #1f1f23 100%);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.08), inset 0 1px 0 rgb(255 255 255 / 0.06), 0 2px 6px rgb(0 0 0 / 0.45);
+  color: var(--color-fg);
+  overflow: hidden;
+}
+
+.app-icon__code {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+/* Kelvin: square, a thin tint bar on the bottom edge, mono code */
+[data-identity="kelvin"] .app-icon::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 12%;
+  background: var(--tint);
+  opacity: 0.9;
+}
+[data-identity="kelvin"] .app-icon__code { color: color-mix(in oklab, var(--tint) 35%, var(--color-fg)); }
+
+/* Slate: 4:3 frame tile, clapper strokes across the top-left corner, condensed code */
+[data-identity="slate"] .app-icon::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 18%;
+  background: repeating-linear-gradient(-55deg, var(--color-fg) 0 7%, transparent 7% 14%);
+  opacity: 0.85;
+  mask-image: linear-gradient(90deg, #000 45%, transparent 46%);
+}
+[data-identity="slate"] .app-icon::after {
+  content: "";
+  position: absolute;
+  inset: 18% 0 auto 0;
+  height: 1px;
+  background: var(--tint);
+}
+[data-identity="slate"] .app-icon__code {
+  font-family: var(--font-sans);
+  font-stretch: 75%;
+  font-weight: 700;
+  translate: 0 8%;
+}
+
+/* Umbra: monochrome glyph in a ring until hover/selection reveals the tint */
+[data-identity="umbra"] .app-icon__inner {
+  display: grid;
+  place-items: center;
+  width: 68%;
+  aspect-ratio: 1;
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.18);
+  transition: box-shadow 200ms var(--ease-out), color 200ms var(--ease-out);
+}
+[data-identity="umbra"] .app-icon__code { font-family: var(--font-sans); font-weight: 300; font-stretch: 125%; }
+[data-identity="umbra"] :is(:hover, [aria-selected="true"], [data-active="true"]) > .app-icon .app-icon__inner,
+[data-identity="umbra"] .app-icon:hover .app-icon__inner {
+  box-shadow: inset 0 0 0 1px var(--tint);
+  color: var(--tint);
+}
+
+/* -------------------------------------------------------------- utilities */
+
+.panel-scroll {
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-g6) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}

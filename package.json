@@ -1,0 +1,36 @@
+{
+  "name": "showtime-os",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "validate": "node --experimental-strip-types --no-warnings=ExperimentalWarning scripts/validate-content.ts",
+    "validate:production": "node --experimental-strip-types --no-warnings=ExperimentalWarning scripts/validate-content.ts --production",
+    "import:showtime": "node --experimental-strip-types --no-warnings=ExperimentalWarning scripts/import-showtime.ts",
+    "test": "node --experimental-strip-types --no-warnings=ExperimentalWarning --test \"tests/unit/**/*.test.ts\"",
+    "test:e2e": "playwright test --trace off",
+    "check": "npm run validate && npm run typecheck && npm run lint && npm test",
+    "vercel-build": "npm run validate:production && next build"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
+  }
+}
