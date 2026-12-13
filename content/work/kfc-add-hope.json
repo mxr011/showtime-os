@@ -1,0 +1,89 @@
+{
+  "slug": "kfc-add-hope",
+  "title": "Add Hope: Impact Stats",
+  "year": 2025,
+  "summary": "Data-led motion for KFC Add Hope, turning donation and feeding numbers into a fast, readable story.",
+  "description": [
+    "Square-format animations for KFC Add Hope that build from 'your donation' to the scale of the programme: meals served, non-profit partners and feeding centres mapped across South Africa.",
+    "Two directions explored."
+  ],
+  "role": [
+    "Motion Design"
+  ],
+  "client": "KFC",
+  "credits": [
+    {
+      "role": "Agency",
+      "name": "Ogilvy"
+    }
+  ],
+  "tags": [],
+  "featured": false,
+  "order": 80,
+  "apps": [
+    {
+      "app": "after-effects",
+      "category": "Motion Design"
+    },
+    {
+      "app": "premiere",
+      "category": "Brand Films"
+    }
+  ],
+  "archive": "commercial-work",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/kfc-add-hope/preview.jpg",
+    "alt": "Two KFC Add Hope stats animations side by side",
+    "width": 1920,
+    "height": 1080
+  },
+  "preview": {
+    "type": "video",
+    "src": "/media/work/kfc-add-hope/preview.mp4",
+    "mobileSrc": "/media/work/kfc-add-hope/preview-mobile.mp4",
+    "poster": "/media/work/kfc-add-hope/preview.jpg",
+    "alt": "KFC Add Hope stats animations side by side",
+    "width": 1920,
+    "height": 1080,
+    "mode": "loop"
+  },
+  "media": [
+    {
+      "type": "video",
+      "src": "/media/work/kfc-add-hope/preview.mp4",
+      "mobileSrc": "/media/work/kfc-add-hope/preview-mobile.mp4",
+      "poster": "/media/work/kfc-add-hope/preview.jpg",
+      "alt": "KFC Add Hope stats animations side by side",
+      "width": 1920,
+      "height": 1080,
+      "mode": "loop"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/kfc-add-hope/stats-1.mp4",
+      "poster": "/media/work/kfc-add-hope/stats-1.jpg",
+      "alt": "KFC Add Hope stats, direction 1",
+      "width": 1080,
+      "height": 1080,
+      "mode": "film",
+      "caption": "Direction 1"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/kfc-add-hope/stats-2.mp4",
+      "poster": "/media/work/kfc-add-hope/stats-2.jpg",
+      "alt": "KFC Add Hope stats, direction 2",
+      "width": 1080,
+      "height": 1080,
+      "mode": "film",
+      "caption": "Direction 2"
+    }
+  ],
+  "source": {
+    "kind": "import",
+    "repo": "project-showtime",
+    "slug": "kfc-add-hope",
+    "importedAt": "2026-12-13"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "vodacom-brand-manifesto",
+  "title": "Brand Manifesto",
+  "year": 2025,
+  "summary": "An internal manifesto film for Vodacom’s brand launch: an edit-led piece about what happens when we connect.",
+  "description": [
+    "Made for Vodacom’s in-house launch of its brand manifesto. A 97-second film cut from everyday South African moments, from home workouts to taxi ranks at night, tied together by a single line: when we connect.",
+    "Led by the edit, with motion design for the type and graphic moments. Delivered as a 16:9 film."
+  ],
+  "role": [
+    "Video Editing",
+    "Motion Design"
+  ],
+  "client": "Vodacom",
+  "credits": [
+    {
+      "role": "Agency",
+      "name": "Ogilvy"
+    }
+  ],
+  "tags": [],
+  "featured": false,
+  "order": 110,
+  "apps": [
+    {
+      "app": "premiere",
+      "category": "Commercials"
+    },
+    {
+      "app": "after-effects",
+      "category": "Commercial Work"
+    }
+  ],
+  "archive": "commercial-work",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/vodacom-brand-manifesto/poster.jpg",
+    "alt": "Vodacom Brand Manifesto: a village at dusk under the line 'when we connect'",
+    "width": 1920,
+    "height": 1080
+  },
+  "preview": {
+    "type": "video",
+    "src": "/media/work/vodacom-brand-manifesto/preview.mp4",
+    "mobileSrc": "/media/work/vodacom-brand-manifesto/preview-mobile.mp4",
+    "poster": "/media/work/vodacom-brand-manifesto/poster.jpg",
+    "alt": "Excerpt from the Vodacom Brand Manifesto",
+    "width": 1280,
+    "height": 720,
+    "mode": "loop"
+  },
+  "media": [
+    {
+      "type": "video",
+      "src": "/media/work/vodacom-brand-manifesto/manifesto.mp4",
+      "poster": "/media/work/vodacom-brand-manifesto/poster.jpg",
+      "alt": "Vodacom Brand Manifesto film",
+      "width": 1280,
+      "height": 720,
+      "mode": "film"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/vodacom-brand-manifesto/still-1.jpg",
+      "alt": "Still: a man training at home",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "type": "image",
+      "src": "/media/work/vodacom-brand-manifesto/still-2.jpg",
+      "alt": "Still from the manifesto",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "type": "image",
+      "src": "/media/work/vodacom-brand-manifesto/still-3.jpg",
+      "alt": "Still from the manifesto",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "source": {
+    "kind": "import",
+    "repo": "project-showtime",
+    "slug": "vodacom-brand-manifesto",
+    "importedAt": "2026-12-13"
+  }
+}

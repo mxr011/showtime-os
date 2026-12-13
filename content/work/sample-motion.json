@@ -4,16 +4,32 @@
   "sample": true,
   "year": 2026,
   "summary": "A generated cellular pattern loop used to build the After Effects composition viewer. Not portfolio work.",
-  "description": ["Generated test animation. Replace with approved work before release."],
-  "role": ["Sample"],
+  "description": [
+    "Generated test animation. Replace with approved work before release."
+  ],
+  "role": [
+    "Sample"
+  ],
   "featured": false,
   "order": 9002,
   "apps": [
-    { "app": "after-effects", "category": "Experimental Motion" },
-    { "app": "experiments", "category": "Creative Coding" }
+    {
+      "app": "after-effects",
+      "category": "Experimental Motion"
+    },
+    {
+      "app": "experiments",
+      "category": "Creative Coding"
+    }
   ],
   "archive": "experiments",
-  "thumbnail": { "type": "image", "src": "/media/work/sample-motion/poster.jpg", "alt": "Sample cellular pattern frame", "width": 1280, "height": 720 },
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/sample-motion/poster.jpg",
+    "alt": "Sample cellular pattern frame",
+    "width": 1280,
+    "height": 720
+  },
   "preview": {
     "type": "video",
     "src": "/media/work/sample-motion/loop.mp4",
@@ -36,6 +52,14 @@
       "mode": "loop"
     }
   ],
-  "layers": ["Pattern Generator", "Amber Tint", "SAMPLE Text", "Adjustment: Grade"],
-  "source": { "kind": "original" }
+  "layers": [
+    "Pattern Generator",
+    "Amber Tint",
+    "SAMPLE Text",
+    "Adjustment: Grade"
+  ],
+  "source": {
+    "kind": "original"
+  },
+  "draft": true
 }

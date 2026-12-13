@@ -1,0 +1,107 @@
+{
+  "slug": "wimpy-engen-worth-the-stop",
+  "title": "Worth the Stop",
+  "year": 2026,
+  "summary": "A summer teaser campaign for Wimpy at Engen: something big, revealed through the W.",
+  "description": [
+    "Teasers for Wimpy's summer partnership with Engen. 'Something big is coming' plays out inside the Wimpy W before resolving into the 'Worth the stop, in every way' lock-up.",
+    "Generic and rewards versions in 16:9, 1:1 and 9:16, plus a broadcast squeezeback."
+  ],
+  "role": [
+    "Motion Design"
+  ],
+  "client": "Wimpy × Engen",
+  "credits": [
+    {
+      "role": "Agency",
+      "name": "Boomtown"
+    }
+  ],
+  "tags": [],
+  "featured": true,
+  "order": 20,
+  "apps": [
+    {
+      "app": "premiere",
+      "category": "Commercials"
+    },
+    {
+      "app": "after-effects",
+      "category": "Commercial Work"
+    }
+  ],
+  "archive": "commercial-work",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/wimpy-engen-worth-the-stop/thumb.jpg",
+    "alt": "Wimpy × Engen: a boy with an ice cream inside the Wimpy W",
+    "width": 1920,
+    "height": 1080
+  },
+  "preview": {
+    "type": "video",
+    "src": "/media/work/wimpy-engen-worth-the-stop/preview.mp4",
+    "poster": "/media/work/wimpy-engen-worth-the-stop/thumb.jpg",
+    "alt": "Wimpy × Engen Worth the Stop teaser",
+    "width": 1280,
+    "height": 720,
+    "mode": "loop"
+  },
+  "media": [
+    {
+      "type": "video",
+      "src": "/media/work/wimpy-engen-worth-the-stop/rewards-16x9.mp4",
+      "poster": "/media/work/wimpy-engen-worth-the-stop/rewards-16x9.jpg",
+      "alt": "Wimpy × Engen rewards teaser, 16:9",
+      "width": 1920,
+      "height": 1080,
+      "mode": "film"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/wimpy-engen-worth-the-stop/squeezeback.mp4",
+      "poster": "/media/work/wimpy-engen-worth-the-stop/squeezeback.jpg",
+      "alt": "Wimpy × Engen broadcast squeezeback",
+      "width": 1920,
+      "height": 1080,
+      "mode": "film",
+      "caption": "Broadcast squeezeback"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/wimpy-engen-worth-the-stop/generic-1x1.mp4",
+      "poster": "/media/work/wimpy-engen-worth-the-stop/generic-1x1.jpg",
+      "alt": "Wimpy × Engen generic teaser, 1:1",
+      "width": 1080,
+      "height": 1080,
+      "mode": "film",
+      "caption": "Generic, 1:1"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/wimpy-engen-worth-the-stop/generic-9x16.mp4",
+      "poster": "/media/work/wimpy-engen-worth-the-stop/generic-9x16.jpg",
+      "alt": "Wimpy × Engen generic teaser, 9:16",
+      "width": 720,
+      "height": 1280,
+      "mode": "film",
+      "caption": "Generic, 9:16"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/wimpy-engen-worth-the-stop/generic-16x9.mp4",
+      "poster": "/media/work/wimpy-engen-worth-the-stop/generic-16x9.jpg",
+      "alt": "Wimpy × Engen generic teaser, 16:9",
+      "width": 1920,
+      "height": 1080,
+      "mode": "film",
+      "caption": "Generic, 16:9"
+    }
+  ],
+  "source": {
+    "kind": "import",
+    "repo": "project-showtime",
+    "slug": "wimpy-engen-worth-the-stop",
+    "importedAt": "2026-12-13"
+  }
+}

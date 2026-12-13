@@ -1,0 +1,109 @@
+{
+  "slug": "kfc-music-comes-from-the-heart",
+  "title": "Music Comes From the Heart",
+  "year": 2025,
+  "summary": "Kinetic type for KFC’s social media campaign with 25K: a line that writes itself over the artist.",
+  "description": [
+    "Short social animations for KFC featuring the artist 25K. 'Music comes from the heart' assembles letter by letter over the portrait, with a handwritten 'the heart' cutting through.",
+    "Four variants across 9:16 and 4:5."
+  ],
+  "role": [
+    "Motion Design"
+  ],
+  "client": "KFC",
+  "credits": [
+    {
+      "role": "Agency",
+      "name": "Ogilvy"
+    }
+  ],
+  "tags": [],
+  "featured": true,
+  "order": 70,
+  "apps": [
+    {
+      "app": "after-effects",
+      "category": "Motion Design"
+    },
+    {
+      "app": "premiere",
+      "category": "Brand Films"
+    }
+  ],
+  "archive": "commercial-work",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/kfc-music-comes-from-the-heart/preview.jpg",
+    "alt": "Three KFC × 25K social animations side by side",
+    "width": 1920,
+    "height": 1080
+  },
+  "preview": {
+    "type": "video",
+    "src": "/media/work/kfc-music-comes-from-the-heart/preview.mp4",
+    "mobileSrc": "/media/work/kfc-music-comes-from-the-heart/preview-mobile.mp4",
+    "poster": "/media/work/kfc-music-comes-from-the-heart/preview.jpg",
+    "alt": "KFC × 25K animations side by side",
+    "width": 1920,
+    "height": 1080,
+    "mode": "loop"
+  },
+  "media": [
+    {
+      "type": "video",
+      "src": "/media/work/kfc-music-comes-from-the-heart/preview.mp4",
+      "mobileSrc": "/media/work/kfc-music-comes-from-the-heart/preview-mobile.mp4",
+      "poster": "/media/work/kfc-music-comes-from-the-heart/preview.jpg",
+      "alt": "KFC × 25K animations side by side",
+      "width": 1920,
+      "height": 1080,
+      "mode": "loop"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/kfc-music-comes-from-the-heart/variant-1.mp4",
+      "poster": "/media/work/kfc-music-comes-from-the-heart/variant-1.jpg",
+      "alt": "KFC × 25K animation, variant 1",
+      "width": 720,
+      "height": 1280,
+      "mode": "film",
+      "caption": "Variant 1"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/kfc-music-comes-from-the-heart/variant-2.mp4",
+      "poster": "/media/work/kfc-music-comes-from-the-heart/variant-2.jpg",
+      "alt": "KFC × 25K animation, variant 2",
+      "width": 720,
+      "height": 1280,
+      "mode": "film",
+      "caption": "Variant 2"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/kfc-music-comes-from-the-heart/variant-3.mp4",
+      "poster": "/media/work/kfc-music-comes-from-the-heart/variant-3.jpg",
+      "alt": "KFC × 25K animation, variant 3",
+      "width": 1024,
+      "height": 1280,
+      "mode": "film",
+      "caption": "Variant 3"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/kfc-music-comes-from-the-heart/variant-4.mp4",
+      "poster": "/media/work/kfc-music-comes-from-the-heart/variant-4.jpg",
+      "alt": "KFC × 25K animation, variant 4",
+      "width": 1024,
+      "height": 1280,
+      "mode": "film",
+      "caption": "Variant 4"
+    }
+  ],
+  "source": {
+    "kind": "import",
+    "repo": "project-showtime",
+    "slug": "kfc-music-comes-from-the-heart",
+    "importedAt": "2026-12-13"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "kfc-all-stars-roulette",
+  "title": "All Stars Roulette",
+  "year": 2025,
+  "summary": "A spin-the-wheel gamification asset for KFC’s All Stars menu.",
+  "description": [
+    "A roulette mechanic for KFC’s All Stars campaign: the wheel spins through the menu and lands on the deal. Built as a digital asset in a 9:16 frame."
+  ],
+  "role": [
+    "Motion Design"
+  ],
+  "client": "KFC",
+  "credits": [
+    {
+      "role": "Agency",
+      "name": "Ogilvy"
+    }
+  ],
+  "tags": [],
+  "featured": false,
+  "order": 120,
+  "apps": [
+    {
+      "app": "after-effects",
+      "category": "Motion Design"
+    },
+    {
+      "app": "premiere",
+      "category": "Brand Films"
+    }
+  ],
+  "archive": "commercial-work",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/kfc-all-stars-roulette/preview.jpg",
+    "alt": "KFC All Stars Roulette vertical animation",
+    "width": 1920,
+    "height": 1080
+  },
+  "preview": {
+    "type": "video",
+    "src": "/media/work/kfc-all-stars-roulette/preview.mp4",
+    "mobileSrc": "/media/work/kfc-all-stars-roulette/preview-mobile.mp4",
+    "poster": "/media/work/kfc-all-stars-roulette/preview.jpg",
+    "alt": "KFC All Stars Roulette animation",
+    "width": 1920,
+    "height": 1080,
+    "mode": "loop"
+  },
+  "media": [
+    {
+      "type": "video",
+      "src": "/media/work/kfc-all-stars-roulette/roulette.mp4",
+      "poster": "/media/work/kfc-all-stars-roulette/roulette.jpg",
+      "alt": "KFC All Stars Roulette, 9:16",
+      "width": 720,
+      "height": 1280,
+      "mode": "film"
+    }
+  ],
+  "source": {
+    "kind": "import",
+    "repo": "project-showtime",
+    "slug": "kfc-all-stars-roulette",
+    "importedAt": "2026-12-13"
+  }
+}

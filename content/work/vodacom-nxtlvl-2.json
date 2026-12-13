@@ -1,0 +1,139 @@
+{
+  "slug": "vodacom-nxtlvl-2",
+  "title": "#NXTLVL 2.0",
+  "year": 2021,
+  "summary": "Vodacom’s Youth Month campaign, curated by young South Africans for young South Africans: a launch film, a case film and a social rollout built on their own content.",
+  "description": [
+    "For Youth Month 2021, Vodacom asked young South Africans to define what NXT LVL means to them. The campaign opened with a film of young creators showing off their skills, produced with Disco Creatives, then rolled out on social media through content the youth made themselves under #VodacomNXTLVL, #NXTLVLYou and their own tags: #NXTLVLFlow, #NXTLVLDrip, #NXTLVLSkills.",
+    "Made at VMLY&R South Africa, with motion design by Marlon and art director Nomonde Mtetwa. The launch film, case film, social stories and banners below are all from the campaign."
+  ],
+  "role": [
+    "Motion Design"
+  ],
+  "client": "Vodacom",
+  "credits": [
+    {
+      "role": "Agency",
+      "name": "VMLY&R South Africa"
+    },
+    {
+      "role": "Chief Creative Officer",
+      "name": "Ryan McManus"
+    },
+    {
+      "role": "Executive Creative Director",
+      "name": "Adam Whitehouse"
+    },
+    {
+      "role": "Creative Direction",
+      "name": "Ana Rocha"
+    },
+    {
+      "role": "Copywriter",
+      "name": "Wendy Seleme"
+    },
+    {
+      "role": "Art Director / Designer",
+      "name": "Nomonde Mtetwa"
+    },
+    {
+      "role": "Motion Design",
+      "name": "Marlon Mosadi, Nomonde Mtetwa"
+    },
+    {
+      "role": "Production",
+      "name": "Disco Creatives"
+    }
+  ],
+  "awards": [
+    {
+      "show": "Bookmarks Awards",
+      "result": "Bronze",
+      "category": "User-Generated Content",
+      "year": 2022
+    },
+    {
+      "show": "Effie Awards",
+      "result": "Finalist",
+      "year": 2022
+    }
+  ],
+  "links": [
+    {
+      "label": "Behance case study",
+      "url": "https://www.behance.net/gallery/177528277/Vodacom-NXTLVL-20-Youth-Campaign-2021"
+    }
+  ],
+  "tags": [
+    "youth",
+    "social",
+    "award"
+  ],
+  "featured": true,
+  "order": 5,
+  "apps": [
+    {
+      "app": "premiere",
+      "category": "Commercials"
+    },
+    {
+      "app": "after-effects",
+      "category": "Commercial Work"
+    }
+  ],
+  "archive": "commercial-work",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/vodacom-nxtlvl-2/case-film.jpg",
+    "alt": "Vodacom #NXTLVL 2.0: young creators’ social posts floating over a red and purple gradient",
+    "width": 1600,
+    "height": 900
+  },
+  "media": [
+    {
+      "type": "embed",
+      "provider": "vimeo",
+      "url": "https://player.vimeo.com/video/855957924?title=0&byline=0&portrait=0&dnt=1",
+      "poster": "/media/work/vodacom-nxtlvl-2/film.jpg",
+      "title": "Vodacom #NXTLVL 2.0 film (2021)",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "type": "embed",
+      "provider": "vimeo",
+      "url": "https://player.vimeo.com/video/927848334?title=0&byline=0&portrait=0&dnt=1",
+      "poster": "/media/work/vodacom-nxtlvl-2/case-film.jpg",
+      "title": "Vodacom #NXTLVL 2.0 case film",
+      "width": 1920,
+      "height": 1080,
+      "caption": "Case film"
+    },
+    {
+      "type": "embed",
+      "provider": "vimeo",
+      "url": "https://player.vimeo.com/video/927760518?title=0&byline=0&portrait=0&dnt=1&loop=1",
+      "poster": "/media/work/vodacom-nxtlvl-2/phone-mockups.jpg",
+      "title": "Vodacom #NXTLVL 2.0 social stories on phones",
+      "width": 1920,
+      "height": 1080,
+      "caption": "Social stories"
+    },
+    {
+      "type": "embed",
+      "provider": "vimeo",
+      "url": "https://player.vimeo.com/video/927914773?title=0&byline=0&portrait=0&dnt=1&loop=1",
+      "poster": "/media/work/vodacom-nxtlvl-2/banners.jpg",
+      "title": "Vodacom #NXTLVL 2.0 banner set",
+      "width": 1920,
+      "height": 1080,
+      "caption": "Banners"
+    }
+  ],
+  "source": {
+    "kind": "import",
+    "repo": "project-showtime",
+    "slug": "vodacom-nxtlvl-2",
+    "importedAt": "2026-12-13"
+  }
+}

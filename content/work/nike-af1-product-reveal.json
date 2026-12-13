@@ -1,0 +1,88 @@
+{
+  "slug": "nike-af1-product-reveal",
+  "title": "Nike AF-1 Product Reveal",
+  "year": 2022,
+  "summary": "A 3D product reveal of the Nike Air Force 1, built around texture, light and camera movement.",
+  "description": [
+    "Marlon’s first full 3D animation, made with Element 3D in After Effects. The focus was texturing, lighting and camera movement: the shoe turns through the light as the camera moves in on the heel, the laces and the sole.",
+    "A 30-second 16:9 piece."
+  ],
+  "role": [
+    "3D Animation",
+    "Lighting",
+    "Camera"
+  ],
+  "tags": [
+    "3d",
+    "element-3d",
+    "after-effects",
+    "product"
+  ],
+  "featured": false,
+  "order": 50,
+  "apps": [
+    {
+      "app": "after-effects",
+      "category": "3D"
+    },
+    {
+      "app": "premiere",
+      "category": "Brand Films"
+    }
+  ],
+  "archive": "experiments",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/nike-af1-product-reveal/poster.jpg",
+    "alt": "Nike Air Force 1 in 3D, in profile over soft bokeh",
+    "width": 1920,
+    "height": 1080
+  },
+  "preview": {
+    "type": "video",
+    "src": "/media/work/nike-af1-product-reveal/preview.mp4",
+    "poster": "/media/work/nike-af1-product-reveal/poster.jpg",
+    "alt": "Nike AF-1 product reveal animation",
+    "width": 1280,
+    "height": 720,
+    "mode": "loop"
+  },
+  "media": [
+    {
+      "type": "video",
+      "src": "/media/work/nike-af1-product-reveal/film.mp4",
+      "poster": "/media/work/nike-af1-product-reveal/poster.jpg",
+      "alt": "Nike AF-1 product reveal",
+      "width": 1920,
+      "height": 1080,
+      "mode": "film"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/nike-af1-product-reveal/still-11.jpg",
+      "alt": "Still: close on the heel",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "type": "image",
+      "src": "/media/work/nike-af1-product-reveal/still-17.jpg",
+      "alt": "Still: the laces and toe box",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "type": "image",
+      "src": "/media/work/nike-af1-product-reveal/still-23.jpg",
+      "alt": "Still: the shoe from above",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "source": {
+    "kind": "import",
+    "repo": "project-showtime",
+    "slug": "nike-af1-product-reveal",
+    "importedAt": "2026-12-13"
+  }
+}

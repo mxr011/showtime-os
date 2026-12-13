@@ -1,0 +1,71 @@
+{
+  "slug": "beats-studio-buds",
+  "title": "Beats Studio Buds",
+  "year": 2021,
+  "summary": "A product spot for Beats Studio Buds: the buds float through soft white spheres as the type builds behind them.",
+  "description": [
+    "Designed and animated by Marlon in After Effects, with Photoshop for the assets. The red buds drift through a field of white spheres while ‘BEATS’ and a handwritten ‘Studio Buds’ settle in behind them.",
+    "A 15-second 16:9 piece."
+  ],
+  "role": [
+    "Design",
+    "Animation"
+  ],
+  "tags": [
+    "after-effects",
+    "product"
+  ],
+  "featured": false,
+  "order": 40,
+  "apps": [
+    {
+      "app": "after-effects",
+      "category": "Experimental Motion"
+    },
+    {
+      "app": "premiere",
+      "category": "Brand Films"
+    }
+  ],
+  "archive": "experiments",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/beats-studio-buds/poster.jpg",
+    "alt": "Beats Studio Buds: red earbuds among white spheres, ‘BEATS Studio Buds’ behind",
+    "width": 1280,
+    "height": 720
+  },
+  "preview": {
+    "type": "video",
+    "src": "/media/work/beats-studio-buds/preview.mp4",
+    "poster": "/media/work/beats-studio-buds/poster.jpg",
+    "alt": "Beats Studio Buds animation",
+    "width": 1280,
+    "height": 720,
+    "mode": "loop"
+  },
+  "media": [
+    {
+      "type": "video",
+      "src": "/media/work/beats-studio-buds/film.mp4",
+      "poster": "/media/work/beats-studio-buds/poster.jpg",
+      "alt": "Beats Studio Buds product spot",
+      "width": 1280,
+      "height": 720,
+      "mode": "film"
+    },
+    {
+      "type": "image",
+      "src": "/media/work/beats-studio-buds/still-1.jpg",
+      "alt": "Still: the handwritten ‘Studio Buds’ writes on beside the buds",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "source": {
+    "kind": "import",
+    "repo": "project-showtime",
+    "slug": "beats-studio-buds",
+    "importedAt": "2026-12-13"
+  }
+}

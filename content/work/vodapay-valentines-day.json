@@ -1,0 +1,98 @@
+{
+  "slug": "vodapay-valentines-day",
+  "title": "VodaPay Valentine’s Day",
+  "year": 2025,
+  "summary": "Valentine’s Day social media execution for the VodaPay app: a promo plus step-by-step reward walkthroughs.",
+  "description": [
+    "Vertical pieces for VodaPay’s Valentine’s Day push on social media: a ‘1GB for R1’ promo and two tutorials that walk through the app screens to claim the Achiever and Exclusive rewards."
+  ],
+  "role": [
+    "Motion Design"
+  ],
+  "client": "Vodacom",
+  "credits": [
+    {
+      "role": "Agency",
+      "name": "Ogilvy"
+    }
+  ],
+  "tags": [],
+  "featured": false,
+  "order": 90,
+  "apps": [
+    {
+      "app": "after-effects",
+      "category": "Motion Design"
+    },
+    {
+      "app": "premiere",
+      "category": "Brand Films"
+    }
+  ],
+  "archive": "commercial-work",
+  "thumbnail": {
+    "type": "image",
+    "src": "/media/work/vodapay-valentines-day/preview.jpg",
+    "alt": "Three VodaPay Valentine’s Day vertical animations side by side",
+    "width": 1920,
+    "height": 1080
+  },
+  "preview": {
+    "type": "video",
+    "src": "/media/work/vodapay-valentines-day/preview.mp4",
+    "mobileSrc": "/media/work/vodapay-valentines-day/preview-mobile.mp4",
+    "poster": "/media/work/vodapay-valentines-day/preview.jpg",
+    "alt": "VodaPay Valentine’s Day animations side by side",
+    "width": 1920,
+    "height": 1080,
+    "mode": "loop"
+  },
+  "media": [
+    {
+      "type": "video",
+      "src": "/media/work/vodapay-valentines-day/preview.mp4",
+      "mobileSrc": "/media/work/vodapay-valentines-day/preview-mobile.mp4",
+      "poster": "/media/work/vodapay-valentines-day/preview.jpg",
+      "alt": "VodaPay Valentine’s Day animations side by side",
+      "width": 1920,
+      "height": 1080,
+      "mode": "loop"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/vodapay-valentines-day/1gb-for-r1.mp4",
+      "poster": "/media/work/vodapay-valentines-day/1gb-for-r1.jpg",
+      "alt": "VodaPay 1GB for R1 promo",
+      "width": 720,
+      "height": 1280,
+      "mode": "film",
+      "caption": "1GB for R1"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/vodapay-valentines-day/achiever-tutorial.mp4",
+      "poster": "/media/work/vodapay-valentines-day/achiever-tutorial.jpg",
+      "alt": "V-Up Achiever tutorial",
+      "width": 720,
+      "height": 1280,
+      "mode": "film",
+      "caption": "Achiever tutorial"
+    },
+    {
+      "type": "video",
+      "src": "/media/work/vodapay-valentines-day/exclusive-tutorial.mp4",
+      "poster": "/media/work/vodapay-valentines-day/exclusive-tutorial.jpg",
+      "alt": "V-Up Exclusive tutorial",
+      "width": 720,
+      "height": 1280,
+      "mode": "film",
+      "caption": "Exclusive tutorial"
+    }
+  ],
+  "source": {
+    "kind": "import",
+    "repo": "project-showtime",
+    "slug": "vodapay-valentines-day",
+    "importedAt": "2026-12-13"
+  }
+}
