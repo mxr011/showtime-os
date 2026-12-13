@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { bounds, openFromDesktop, settle, startDesktop, win } from "./helpers";
 
-const AREA = { x: 0, y: 28, w: 1440, h: 900 - 28 - 72 };
+const AREA = { x: 0, y: 34, w: 1440, h: 900 - 34 - 84 };
 
 test.beforeEach(async ({ page }) => startDesktop(page));
 
@@ -65,13 +65,13 @@ test("dragging a maximised window restores it under the pointer", async ({ page 
   await openFromDesktop(page, "test-pattern");
   await win(page, "test-pattern").getByTestId("win-maximize").click();
   await settle(page, "test-pattern");
-  await page.mouse.move(700, 44);
+  await page.mouse.move(700, 52);
   await page.mouse.down();
   await page.mouse.move(700, 300, { steps: 8 });
   await page.mouse.up();
   await expect(win(page, "test-pattern")).toHaveAttribute("data-state", "normal");
   const b = await bounds(page, "test-pattern");
-  expect(b.w).toBe(620);
+  expect(b.w).toBe(730);
 });
 
 test("resizing from the corner changes the size and respects the minimum", async ({ page }) => {

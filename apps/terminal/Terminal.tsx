@@ -121,7 +121,7 @@ export default function Terminal({ windowId, layout }: AppProps) {
   return (
     <div
       ref={rootRef}
-      className="flex h-full min-h-0 flex-col bg-[#0c0c0d] font-mono text-[12.5px] leading-[1.55] text-fg"
+      className="flex h-full min-h-0 flex-col bg-[#0c0c0d] font-mono text-[0.9375rem] leading-[1.55] text-fg"
       onMouseUp={() => !window.getSelection()?.toString() && inputRef.current?.focus()}
       data-testid="terminal"
       data-cwd={cwd}

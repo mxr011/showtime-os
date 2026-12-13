@@ -5,7 +5,7 @@ export const manifest: AppManifest = {
   name: "About This Computer",
   description: "System information: the person this computer belongs to.",
   icon: { glyph: "about", tint: "#A9A9AE" },
-  defaultSize: { w: 640, h: 460 },
+  defaultSize: { w: 760, h: 540 },
   minSize: { w: 520, h: 380 },
   singleInstance: true,
   desktop: true,

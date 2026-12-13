@@ -7,7 +7,7 @@ import { useSystem } from "../store";
 import { AppIcon } from "@/ui/AppIcon";
 import { WALLPAPERS } from "./Wallpaper";
 
-const ROW = 92; // icon cell height, used for left/right keyboard movement
+const ROW = 108; // icon cell height, used for left/right keyboard movement
 
 /**
  * Desktop icons: single click selects, double click (or Enter) opens, a single tap opens on touch,
@@ -115,7 +115,7 @@ export function Desktop() {
               }}
             >
               <span className={`rounded-control p-1 ${isSel ? "bg-select" : ""}`}>
-                <AppIcon icon={app.icon} size={44} />
+                <AppIcon icon={app.icon} size={52} />
               </span>
               <span
                 className={`line-clamp-2 max-w-full rounded-input px-1 text-center text-xs leading-tight [text-shadow:0_1px_2px_rgb(0_0_0/0.8)] ${

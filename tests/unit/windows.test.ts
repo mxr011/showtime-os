@@ -149,3 +149,13 @@ test("a single-instance app reuses its window and switches to the requested docu
   s = wmReducer(s, { type: "open", spec });
   assert.equal(s.windows[s.order[0]].docId, "a");
 });
+
+test("a new window opens fully inside the work area, even when it is as wide as the screen", () => {
+  const spec = { appId: "x", title: "X", size: { w: 1600, h: 1000 }, minSize: { w: 200, h: 100 }, singleInstance: false };
+  let s = { ...initialWM(), area: { x: 0, y: 34, w: 1440, h: 782 } };
+  for (let i = 0; i < 4; i++) s = wmReducer(s, { type: "open", spec });
+  for (const id of s.order) {
+    const b = s.windows[id].bounds;
+    assert.ok(b.x >= 0 && b.x + b.w <= 1440 && b.y >= 34 && b.y + b.h <= 34 + 782, JSON.stringify(b));
+  }
+});

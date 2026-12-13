@@ -10,7 +10,7 @@ import { Mark } from "@/ui/Mark";
 import { Clock } from "./Clock";
 import { toggleSearch } from "../search/searchState";
 
-export const SYSTEM_BAR_H = 28;
+export const SYSTEM_BAR_H = 34;
 
 type MenuDef = { id: string; label: React.ReactNode; title: string; items: () => MenuItem[] };
 

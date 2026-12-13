@@ -5,7 +5,7 @@ export const manifest: AppManifest = {
   name: "Recycle Bin",
   description: "Things that did not make the cut.",
   icon: { glyph: "recycle-bin", tint: "#A9A9AE" },
-  defaultSize: { w: 720, h: 480 },
+  defaultSize: { w: 850, h: 570 },
   minSize: { w: 420, h: 320 },
   singleInstance: true,
   desktop: true,

@@ -5,7 +5,7 @@ export const manifest: AppManifest = {
   name: "Illustrator",
   description: "Identity, logo and vector work on artboards.",
   icon: { code: "Ai", tint: "#D9905A" },
-  defaultSize: { w: 1180, h: 740 },
+  defaultSize: { w: 1390, h: 870 },
   minSize: { w: 680, h: 440 },
   singleInstance: true,
   desktop: true,

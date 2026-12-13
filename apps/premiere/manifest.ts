@@ -5,7 +5,7 @@ export const manifest: AppManifest = {
   name: "Premiere Pro",
   description: "Edits and films in an editing workspace, with the timeline bound to real playback.",
   icon: { code: "Pr", tint: "#B58BD0" },
-  defaultSize: { w: 1280, h: 780 },
+  defaultSize: { w: 1510, h: 920 },
   minSize: { w: 760, h: 480 },
   singleInstance: true,
   desktop: true,

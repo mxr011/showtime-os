@@ -6,7 +6,7 @@ import { openContextMenu } from "../menus/ContextMenu";
 import { AppIcon } from "@/ui/AppIcon";
 import type { AppManifest } from "../types";
 
-export const DOCK_H = 72;
+export const DOCK_H = 84;
 
 /**
  * Dock and taskbar in one: pinned apps, then any running app that is not pinned,
@@ -50,7 +50,7 @@ export function Dock() {
             );
           }}
         >
-          <AppIcon icon={app.icon} size={44} />
+          <AppIcon icon={app.icon} size={52} />
           <span
             role="tooltip"
             className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 rounded-control border border-line-strong bg-g3 px-2 py-0.5 text-xs whitespace-nowrap text-fg opacity-0 shadow-(--shadow-menu) transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
